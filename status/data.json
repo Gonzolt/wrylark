@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T03:58:34+01:00",
+ "generated": "2026-11-28T16:03:45+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -76,7 +76,7 @@
    "name": "Publish"
   }
  ],
- "upload_blocked_until": "2026-11-28T12:00+01:00",
+ "upload_blocked_until": null,
  "upcoming": [
   {
    "title": "The Shrimp Eye That Taught a Camera to Spot Cancer",
@@ -88,7 +88,7 @@
    "avg_pct": null,
    "seconds": 82.79,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-mantis-polarization-camera-that-spots-cancer.jpg"
   },
   {
@@ -101,7 +101,7 @@
    "avg_pct": null,
    "seconds": 33.71,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-mantis-polarization-camera-that-spots-cancer-p1.jpg"
   },
   {
@@ -114,7 +114,7 @@
    "avg_pct": null,
    "seconds": 28.37,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-mantis-polarization-camera-that-spots-cancer-p2.jpg"
   },
   {
@@ -127,7 +127,7 @@
    "avg_pct": null,
    "seconds": 27.29,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-mantis-polarization-camera-that-spots-cancer-p3.jpg"
   },
   {
@@ -140,7 +140,7 @@
    "avg_pct": null,
    "seconds": 75.33,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-lotus-lotusan-self-cleaning-facade-paint.jpg"
   },
   {
@@ -153,7 +153,7 @@
    "avg_pct": null,
    "seconds": 28.25,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-lotus-lotusan-self-cleaning-facade-paint-p1.jpg"
   },
   {
@@ -166,7 +166,7 @@
    "avg_pct": null,
    "seconds": 24.7,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-lotus-lotusan-self-cleaning-facade-paint-p2.jpg"
   },
   {
@@ -179,7 +179,7 @@
    "avg_pct": null,
    "seconds": 28.97,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-lotus-lotusan-self-cleaning-facade-paint-p3.jpg"
   },
   {
@@ -192,7 +192,7 @@
    "avg_pct": null,
    "seconds": 77.55,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone.jpg"
   },
   {
@@ -205,7 +205,7 @@
    "avg_pct": null,
    "seconds": 29.95,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p1.jpg"
   },
   {
@@ -218,7 +218,7 @@
    "avg_pct": null,
    "seconds": 26.6,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p2.jpg"
   },
   {
@@ -231,7 +231,7 @@
    "avg_pct": null,
    "seconds": 27.56,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p3.jpg"
   },
   {
@@ -244,7 +244,7 @@
    "avg_pct": null,
    "seconds": 20.16,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-locust-collision-avoidance-sensor-for-cars-p2.jpg"
   },
   {
@@ -257,7 +257,7 @@
    "avg_pct": null,
    "seconds": 19.35,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-locust-collision-avoidance-sensor-for-cars-p4.jpg"
   },
   {
@@ -270,7 +270,7 @@
    "avg_pct": null,
    "seconds": 81.92,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment.jpg"
   },
   {
@@ -283,7 +283,7 @@
    "avg_pct": null,
    "seconds": 20.63,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p2.jpg"
   },
   {
@@ -296,7 +296,7 @@
    "avg_pct": null,
    "seconds": 17.17,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p3.jpg"
   },
   {
@@ -309,7 +309,7 @@
    "avg_pct": null,
    "seconds": 16.85,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p4.jpg"
   },
   {
@@ -322,7 +322,7 @@
    "avg_pct": null,
    "seconds": 73.62,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings.jpg"
   },
   {
@@ -335,7 +335,7 @@
    "avg_pct": null,
    "seconds": 28.67,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p1.jpg"
   },
   {
@@ -348,7 +348,7 @@
    "avg_pct": null,
    "seconds": 27.75,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p2.jpg"
   },
   {
@@ -361,7 +361,7 @@
    "avg_pct": null,
    "seconds": 23.77,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p3.jpg"
   },
   {
@@ -374,7 +374,7 @@
    "avg_pct": null,
    "seconds": 71.4,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces.jpg"
   },
   {
@@ -387,7 +387,7 @@
    "avg_pct": null,
    "seconds": 22.57,
    "url": null,
-   "note": "YouTube upload limit, next try 12:00",
+   "note": "uploads at the next chance",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p1.jpg"
   }
  ],
@@ -425,11 +425,6 @@
  ],
  "topics_left": 29,
  "log": [
-  {
-   "t": "2026-11-27T22:31:39+01:00",
-   "stage": "animate",
-   "msg": "2026-11-27-seashell-tougher-ceramics-p2: 20.86 s rendered in 46 s"
-  },
   {
    "t": "2026-11-27T22:32:55+01:00",
    "stage": "animate",
@@ -549,6 +544,11 @@
    "t": "2026-11-27T22:48:14+01:00",
    "stage": "publish",
    "msg": "re-cut: The Octopus Sucker That Became a Glue-Free Wet Patch -> 3 parts (25.43 s, 24.23 s, 20.46 s) in 237 s (0 sets left)"
+  },
+  {
+   "t": "2026-11-28T16:03:42+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

@@ -1,20 +1,20 @@
 {
- "generated": "2026-11-29T03:30:43+01:00",
+ "generated": "2026-11-29T03:49:04+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
   "state": "idle",
-  "note": "283 Shorts queued (30 days); next check soon",
+  "note": "291 Shorts queued (30 days); next check soon",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0434",
-  "title": "The Octopus Sucker That Became a Glue-Free Wet Patch (Part 3/3)",
+  "id": "run-0437",
+  "title": "Vampire Bat Spit Became a Stroke Drug Tested Up to 9 Hours (Part 3/3)",
   "series": "copied",
   "state": "done",
-  "stage": "animate",
-  "started": "2026-11-27T22:46:56+01:00",
-  "ended": "2026-11-27T22:48:08+01:00",
+  "stage": "checks",
+  "started": "2026-11-29T03:37:54+01:00",
+  "ended": "2026-11-29T03:38:55+01:00",
   "stages": {
    "research": {
     "state": "wait"
@@ -29,7 +29,7 @@
     "state": "done"
    },
    "animate": {
-    "state": "run"
+    "state": "done"
    },
    "checks": {
     "state": "done"
@@ -393,10 +393,10 @@
  ],
  "published": [],
  "overview": {
-  "built": 292,
+  "built": 293,
   "published": 0,
   "rejected": 26,
-  "waiting_you": 290,
+  "waiting_you": 291,
   "total_views": 0,
   "median_views": 0,
   "by_series": {
@@ -425,81 +425,6 @@
  ],
  "topics_left": 29,
  "log": [
-  {
-   "t": "2026-11-28T16:04:19+01:00",
-   "stage": "publish",
-   "msg": "scheduled The Paint That Cleans Itself, Copied From a Lotus Leaf (Part 2/3) for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:04:23+01:00",
-   "stage": "publish",
-   "msg": "scheduled The Paint That Cleans Itself, Copied From a Lotus Leaf (Part 3/3) for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:04:30+01:00",
-   "stage": "publish",
-   "msg": "scheduled Lockheed Built a Drone Shaped Like a Falling Maple Seed for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:04:34+01:00",
-   "stage": "publish",
-   "msg": "scheduled Lockheed Built a Drone Shaped Like a Falling Maple Seed (Part 1/3) for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:04:35+01:00",
-   "stage": "publish",
-   "msg": "YouTube's daily upload limit reached; uploads pause until Sat 18:04 (phone-verify the channel at youtube.com/verify to raise it)"
-  },
-  {
-   "t": "2026-11-28T16:11:27+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
-   "t": "2026-11-28T16:11:30+01:00",
-   "stage": "publish",
-   "msg": "views refreshed for 10 videos"
-  },
-  {
-   "t": "2026-11-28T18:11:42+01:00",
-   "stage": "publish",
-   "msg": "YouTube's daily upload limit reached; uploads pause until Sat 20:11 (phone-verify the channel at youtube.com/verify to raise it)"
-  },
-  {
-   "t": "2026-11-28T20:11:50+01:00",
-   "stage": "publish",
-   "msg": "YouTube's daily upload limit reached; uploads pause until Sat 22:11 (phone-verify the channel at youtube.com/verify to raise it)"
-  },
-  {
-   "t": "2026-11-28T22:11:57+01:00",
-   "stage": "publish",
-   "msg": "views refreshed for 10 videos"
-  },
-  {
-   "t": "2026-11-28T22:11:58+01:00",
-   "stage": "publish",
-   "msg": "YouTube's daily upload limit reached; uploads pause until Sun 00:11 (phone-verify the channel at youtube.com/verify to raise it)"
-  },
-  {
-   "t": "2026-11-29T00:12:06+01:00",
-   "stage": "publish",
-   "msg": "YouTube's daily upload limit reached; uploads pause until Sun 02:12 (phone-verify the channel at youtube.com/verify to raise it)"
-  },
-  {
-   "t": "2026-11-29T02:12:15+01:00",
-   "stage": "publish",
-   "msg": "YouTube's daily upload limit reached; uploads pause until Sun 04:12 (phone-verify the channel at youtube.com/verify to raise it)"
-  },
-  {
-   "t": "2026-11-29T03:20:38+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
-   "t": "2026-11-29T03:20:39+01:00",
-   "stage": "publish",
-   "msg": "views refreshed for 10 videos"
-  },
   {
    "t": "2026-11-29T03:25:06+01:00",
    "stage": "checks",
@@ -549,6 +474,81 @@
    "t": "2026-11-29T03:28:47+01:00",
    "stage": "checks",
    "msg": "redo re-rendered: The Locust Neuron Being Taught to Drive a Car (Part 3/4): passed"
+  },
+  {
+   "t": "2026-11-29T03:31:55+01:00",
+   "stage": "animate",
+   "msg": "2026-11-26-matabele-wound-care-and-antimicrobial-treatment: 81.92 s rendered in 184 s"
+  },
+  {
+   "t": "2026-11-29T03:32:08+01:00",
+   "stage": "checks",
+   "msg": "redo re-rendered: The Ants That Treat Infected Wounds With Their Own Antibiotics: passed"
+  },
+  {
+   "t": "2026-11-29T03:32:47+01:00",
+   "stage": "animate",
+   "msg": "2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p2: 20.63 s rendered in 35 s"
+  },
+  {
+   "t": "2026-11-29T03:32:59+01:00",
+   "stage": "checks",
+   "msg": "redo re-rendered: The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 2/4): passed"
+  },
+  {
+   "t": "2026-11-29T03:33:36+01:00",
+   "stage": "animate",
+   "msg": "2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p3: 17.17 s rendered in 33 s"
+  },
+  {
+   "t": "2026-11-29T03:33:49+01:00",
+   "stage": "checks",
+   "msg": "redo re-rendered: The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 3/4): passed"
+  },
+  {
+   "t": "2026-11-29T03:34:25+01:00",
+   "stage": "animate",
+   "msg": "2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p4: 16.85 s rendered in 32 s"
+  },
+  {
+   "t": "2026-11-29T03:34:37+01:00",
+   "stage": "checks",
+   "msg": "redo re-rendered: The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 4/4): passed"
+  },
+  {
+   "t": "2026-11-29T03:35:14+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-11-29T03:35:15+01:00",
+   "stage": "publish",
+   "msg": "views refreshed for 10 videos"
+  },
+  {
+   "t": "2026-11-29T03:36:43+01:00",
+   "stage": "animate",
+   "msg": "2026-11-27-vampire-desmoteplase-clot-dissolving-stroke-drug-p1: 31.06 s rendered in 52 s"
+  },
+  {
+   "t": "2026-11-29T03:37:44+01:00",
+   "stage": "animate",
+   "msg": "2026-11-27-vampire-desmoteplase-clot-dissolving-stroke-drug-p2: 21.01 s rendered in 36 s"
+  },
+  {
+   "t": "2026-11-29T03:38:44+01:00",
+   "stage": "animate",
+   "msg": "2026-11-27-vampire-desmoteplase-clot-dissolving-stroke-drug-p3: 17.0 s rendered in 37 s"
+  },
+  {
+   "t": "2026-11-29T03:38:55+01:00",
+   "stage": "publish",
+   "msg": "set ready: Vampire Bat Spit Became a Stroke Drug Tested Up to 9 Hours = full video + 3 parts (31.06 s, 21.01 s, 17.0 s)"
+  },
+  {
+   "t": "2026-11-29T03:39:01+01:00",
+   "stage": "publish",
+   "msg": "re-cut: Vampire Bat Spit Became a Stroke Drug Tested Up to 9 Hours -> 3 parts (31.06 s, 21.01 s, 17.0 s) in 224 s (0 sets left)"
   }
  ]
 }

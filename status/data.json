@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:39:49+01:00",
+ "generated": "2026-11-29T16:11:52+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -235,23 +235,10 @@
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p3.jpg"
   },
   {
-   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics",
-   "series": "first",
-   "status": "waiting",
-   "publish_at": "2026-12-03T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 81.92,
-   "url": null,
-   "note": "YouTube upload limit, next try 16:19",
-   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment.jpg"
-  },
-  {
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 1/4)",
    "series": "first",
    "status": "waiting",
-   "publish_at": "2026-12-04T11:00+01:00",
+   "publish_at": "2026-12-03T19:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -264,7 +251,7 @@
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 2/4)",
    "series": "first",
    "status": "waiting",
-   "publish_at": "2026-12-04T15:00+01:00",
+   "publish_at": "2026-12-04T11:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -277,7 +264,7 @@
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 3/4)",
    "series": "first",
    "status": "waiting",
-   "publish_at": "2026-12-04T19:00+01:00",
+   "publish_at": "2026-12-04T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -290,7 +277,7 @@
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 4/4)",
    "series": "first",
    "status": "waiting",
-   "publish_at": "2026-12-05T11:00+01:00",
+   "publish_at": "2026-12-04T19:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -300,23 +287,10 @@
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p4.jpg"
   },
   {
-   "title": "Solar Panels Got Better by Copying the Eye of a Moth",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-05T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 73.62,
-   "url": null,
-   "note": "YouTube upload limit, next try 16:19",
-   "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings.jpg"
-  },
-  {
    "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 1/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-05T19:00+01:00",
+   "publish_at": "2026-12-05T11:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -329,7 +303,7 @@
    "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 2/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-06T11:00+01:00",
+   "publish_at": "2026-12-05T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -342,7 +316,7 @@
    "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 3/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-06T15:00+01:00",
+   "publish_at": "2026-12-05T19:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -352,23 +326,10 @@
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p3.jpg"
   },
   {
-   "title": "The Desert Beetle That Drinks Fog Off Its Own Back",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-06T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 71.4,
-   "url": null,
-   "note": "YouTube upload limit, next try 16:19",
-   "poster": "p/2026-11-26-namib-fog-harvesting-surfaces.jpg"
-  },
-  {
    "title": "The Desert Beetle That Drinks Fog Off Its Own Back (Part 1/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-07T11:00+01:00",
+   "publish_at": "2026-12-06T11:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -381,7 +342,7 @@
    "title": "The Desert Beetle That Drinks Fog Off Its Own Back (Part 2/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-07T15:00+01:00",
+   "publish_at": "2026-12-06T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -389,6 +350,45 @@
    "url": null,
    "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p2.jpg"
+  },
+  {
+   "title": "The Desert Beetle That Drinks Fog Off Its Own Back (Part 3/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-06T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 29.18,
+   "url": null,
+   "note": "YouTube upload limit, next try 16:19",
+   "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p3.jpg"
+  },
+  {
+   "title": "The Shell Animal That Ran Ballast Tanks First (Part 1/3)",
+   "series": "first",
+   "status": "waiting",
+   "publish_at": "2026-12-07T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 29.91,
+   "url": null,
+   "note": "YouTube upload limit, next try 16:19",
+   "poster": "p/2026-11-26-nautilus-submarine-ballast-tanks-p1.jpg"
+  },
+  {
+   "title": "The Shell Animal That Ran Ballast Tanks First (Part 2/3)",
+   "series": "first",
+   "status": "waiting",
+   "publish_at": "2026-12-07T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 30.51,
+   "url": null,
+   "note": "YouTube upload limit, next try 16:19",
+   "poster": "p/2026-11-26-nautilus-submarine-ballast-tanks-p2.jpg"
   }
  ],
  "published": [],
@@ -425,11 +425,6 @@
  ],
  "topics_left": 29,
  "log": [
-  {
-   "t": "2026-11-29T03:28:36+01:00",
-   "stage": "animate",
-   "msg": "2026-11-26-locust-collision-avoidance-sensor-for-cars-p3: 16.96 s rendered in 32 s"
-  },
   {
    "t": "2026-11-29T03:28:47+01:00",
    "stage": "checks",
@@ -549,6 +544,11 @@
    "t": "2026-11-29T15:39:47+01:00",
    "stage": "publish",
    "msg": "views refreshed for 10 videos"
+  },
+  {
+   "t": "2026-11-29T16:11:51+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-29T03:12:20+01:00",
+ "generated": "2026-11-29T03:30:43+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
   "state": "idle",
-  "note": "281 Shorts queued (30 days); next check soon",
+  "note": "283 Shorts queued (30 days); next check soon",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
@@ -12,7 +12,7 @@
   "title": "The Octopus Sucker That Became a Glue-Free Wet Patch (Part 3/3)",
   "series": "copied",
   "state": "done",
-  "stage": "checks",
+  "stage": "animate",
   "started": "2026-11-27T22:46:56+01:00",
   "ended": "2026-11-27T22:48:08+01:00",
   "stages": {
@@ -29,7 +29,7 @@
     "state": "done"
    },
    "animate": {
-    "state": "done"
+    "state": "run"
    },
    "checks": {
     "state": "done"
@@ -248,10 +248,23 @@
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment.jpg"
   },
   {
-   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 2/4)",
+   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 1/4)",
    "series": "first",
    "status": "waiting",
    "publish_at": "2026-12-04T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 19.33,
+   "url": null,
+   "note": "YouTube upload limit, next try 04:12",
+   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p1.jpg"
+  },
+  {
+   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 2/4)",
+   "series": "first",
+   "status": "waiting",
+   "publish_at": "2026-12-04T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -264,7 +277,7 @@
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 3/4)",
    "series": "first",
    "status": "waiting",
-   "publish_at": "2026-12-04T15:00+01:00",
+   "publish_at": "2026-12-04T19:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -277,7 +290,7 @@
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 4/4)",
    "series": "first",
    "status": "waiting",
-   "publish_at": "2026-12-04T19:00+01:00",
+   "publish_at": "2026-12-05T11:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -290,7 +303,7 @@
    "title": "Solar Panels Got Better by Copying the Eye of a Moth",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-05T11:00+01:00",
+   "publish_at": "2026-12-05T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -303,7 +316,7 @@
    "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 1/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-05T15:00+01:00",
+   "publish_at": "2026-12-05T19:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -316,7 +329,7 @@
    "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 2/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-05T19:00+01:00",
+   "publish_at": "2026-12-06T11:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -329,7 +342,7 @@
    "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 3/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-06T11:00+01:00",
+   "publish_at": "2026-12-06T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -342,7 +355,7 @@
    "title": "The Desert Beetle That Drinks Fog Off Its Own Back",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-06T15:00+01:00",
+   "publish_at": "2026-12-06T19:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -355,7 +368,7 @@
    "title": "The Desert Beetle That Drinks Fog Off Its Own Back (Part 1/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-06T19:00+01:00",
+   "publish_at": "2026-12-07T11:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -368,7 +381,7 @@
    "title": "The Desert Beetle That Drinks Fog Off Its Own Back (Part 2/3)",
    "series": "copied",
    "status": "waiting",
-   "publish_at": "2026-12-07T11:00+01:00",
+   "publish_at": "2026-12-07T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
@@ -376,19 +389,6 @@
    "url": null,
    "note": "YouTube upload limit, next try 04:12",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p2.jpg"
-  },
-  {
-   "title": "The Desert Beetle That Drinks Fog Off Its Own Back (Part 3/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-07T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 29.18,
-   "url": null,
-   "note": "YouTube upload limit, next try 04:12",
-   "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p3.jpg"
   }
  ],
  "published": [],
@@ -425,66 +425,6 @@
  ],
  "topics_left": 29,
  "log": [
-  {
-   "t": "2026-11-27T22:45:29+01:00",
-   "stage": "animate",
-   "msg": "2026-11-27-octopus-suction-adhesive-patch-that-works-underw-p1: 25.43 s rendered in 55 s"
-  },
-  {
-   "t": "2026-11-27T22:46:48+01:00",
-   "stage": "animate",
-   "msg": "2026-11-27-octopus-suction-adhesive-patch-that-works-underw-p2: 24.23 s rendered in 53 s"
-  },
-  {
-   "t": "2026-11-27T22:47:58+01:00",
-   "stage": "animate",
-   "msg": "2026-11-27-octopus-suction-adhesive-patch-that-works-underw-p3: 20.46 s rendered in 47 s"
-  },
-  {
-   "t": "2026-11-27T22:48:08+01:00",
-   "stage": "publish",
-   "msg": "set ready: The Octopus Sucker That Became a Glue-Free Wet Patch = full video + 3 parts (25.43 s, 24.23 s, 20.46 s)"
-  },
-  {
-   "t": "2026-11-27T22:48:14+01:00",
-   "stage": "publish",
-   "msg": "re-cut: The Octopus Sucker That Became a Glue-Free Wet Patch -> 3 parts (25.43 s, 24.23 s, 20.46 s) in 237 s (0 sets left)"
-  },
-  {
-   "t": "2026-11-28T16:03:42+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
-   "t": "2026-11-28T16:03:55+01:00",
-   "stage": "publish",
-   "msg": "scheduled The Shrimp Eye That Taught a Camera to Spot Cancer for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:03:59+01:00",
-   "stage": "publish",
-   "msg": "scheduled The Shrimp Eye That Taught a Camera to Spot Cancer (Part 1/3) for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:04:03+01:00",
-   "stage": "publish",
-   "msg": "scheduled The Shrimp Eye That Taught a Camera to Spot Cancer (Part 2/3) for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:04:07+01:00",
-   "stage": "publish",
-   "msg": "scheduled The Shrimp Eye That Taught a Camera to Spot Cancer (Part 3/3) for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:04:13+01:00",
-   "stage": "publish",
-   "msg": "scheduled The Paint That Cleans Itself, Copied From a Lotus Leaf for 2026-11-28 22:48"
-  },
-  {
-   "t": "2026-11-28T16:04:16+01:00",
-   "stage": "publish",
-   "msg": "scheduled The Paint That Cleans Itself, Copied From a Lotus Leaf (Part 1/3) for 2026-11-28 22:48"
-  },
   {
    "t": "2026-11-28T16:04:19+01:00",
    "stage": "publish",
@@ -549,6 +489,66 @@
    "t": "2026-11-29T02:12:15+01:00",
    "stage": "publish",
    "msg": "YouTube's daily upload limit reached; uploads pause until Sun 04:12 (phone-verify the channel at youtube.com/verify to raise it)"
+  },
+  {
+   "t": "2026-11-29T03:20:38+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-11-29T03:20:39+01:00",
+   "stage": "publish",
+   "msg": "views refreshed for 10 videos"
+  },
+  {
+   "t": "2026-11-29T03:25:06+01:00",
+   "stage": "checks",
+   "msg": "redo re-checked: Vampire Bat Spit Became a Stroke Drug Tested Up to 9 Hours: passed"
+  },
+  {
+   "t": "2026-11-29T03:25:23+01:00",
+   "stage": "checks",
+   "msg": "redo re-checked: Solar Mirrors Were Laid Out Like Sunflower Seeds to Save Land: passed"
+  },
+  {
+   "t": "2026-11-29T03:25:39+01:00",
+   "stage": "checks",
+   "msg": "redo re-checked: The CIA Wired a Cat to Spy, and a Taxi Ended It (Part 2/3): passed"
+  },
+  {
+   "t": "2026-11-29T03:25:54+01:00",
+   "stage": "checks",
+   "msg": "redo re-checked: The Navy Hull Test That Led to Shark-Skin Hospital Plastic (Part 1/3): passed"
+  },
+  {
+   "t": "2026-11-29T03:26:44+01:00",
+   "stage": "animate",
+   "msg": "2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p1: 19.33 s rendered in 41 s"
+  },
+  {
+   "t": "2026-11-29T03:26:55+01:00",
+   "stage": "checks",
+   "msg": "redo re-rendered: The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 1/4): passed"
+  },
+  {
+   "t": "2026-11-29T03:27:49+01:00",
+   "stage": "animate",
+   "msg": "2026-11-26-remora-reversible-underwater-suction-disc-robot-p3: 22.08 s rendered in 40 s"
+  },
+  {
+   "t": "2026-11-29T03:28:01+01:00",
+   "stage": "checks",
+   "msg": "redo re-rendered: The Fish That Taught a Robot to Let Go Underwater (Part 3/3): passed"
+  },
+  {
+   "t": "2026-11-29T03:28:36+01:00",
+   "stage": "animate",
+   "msg": "2026-11-26-locust-collision-avoidance-sensor-for-cars-p3: 16.96 s rendered in 32 s"
+  },
+  {
+   "t": "2026-11-29T03:28:47+01:00",
+   "stage": "checks",
+   "msg": "redo re-rendered: The Locust Neuron Being Taught to Drive a Car (Part 3/4): passed"
   }
  ]
 }

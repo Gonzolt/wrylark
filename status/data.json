@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:19:40+01:00",
+ "generated": "2026-11-29T14:19:44+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -76,7 +76,7 @@
    "name": "Publish"
   }
  ],
- "upload_blocked_until": "2026-11-29T14:19+01:00",
+ "upload_blocked_until": "2026-11-29T16:19+01:00",
  "upcoming": [
   {
    "title": "The Shrimp Eye That Taught a Camera to Spot Cancer",
@@ -218,7 +218,7 @@
    "avg_pct": null,
    "seconds": 26.6,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p2.jpg"
   },
   {
@@ -231,7 +231,7 @@
    "avg_pct": null,
    "seconds": 27.56,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p3.jpg"
   },
   {
@@ -244,7 +244,7 @@
    "avg_pct": null,
    "seconds": 81.92,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment.jpg"
   },
   {
@@ -257,7 +257,7 @@
    "avg_pct": null,
    "seconds": 19.33,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p1.jpg"
   },
   {
@@ -270,7 +270,7 @@
    "avg_pct": null,
    "seconds": 20.63,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p2.jpg"
   },
   {
@@ -283,7 +283,7 @@
    "avg_pct": null,
    "seconds": 17.17,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p3.jpg"
   },
   {
@@ -296,7 +296,7 @@
    "avg_pct": null,
    "seconds": 16.85,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p4.jpg"
   },
   {
@@ -309,7 +309,7 @@
    "avg_pct": null,
    "seconds": 73.62,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings.jpg"
   },
   {
@@ -322,7 +322,7 @@
    "avg_pct": null,
    "seconds": 28.67,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p1.jpg"
   },
   {
@@ -335,7 +335,7 @@
    "avg_pct": null,
    "seconds": 27.75,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p2.jpg"
   },
   {
@@ -348,7 +348,7 @@
    "avg_pct": null,
    "seconds": 23.77,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p3.jpg"
   },
   {
@@ -361,7 +361,7 @@
    "avg_pct": null,
    "seconds": 71.4,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces.jpg"
   },
   {
@@ -374,7 +374,7 @@
    "avg_pct": null,
    "seconds": 22.57,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p1.jpg"
   },
   {
@@ -387,7 +387,7 @@
    "avg_pct": null,
    "seconds": 26.22,
    "url": null,
-   "note": "YouTube upload limit, next try 14:19",
+   "note": "YouTube upload limit, next try 16:19",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p2.jpg"
   }
  ],
@@ -425,11 +425,6 @@
  ],
  "topics_left": 29,
  "log": [
-  {
-   "t": "2026-11-29T03:27:49+01:00",
-   "stage": "animate",
-   "msg": "2026-11-26-remora-reversible-underwater-suction-disc-robot-p3: 22.08 s rendered in 40 s"
-  },
   {
    "t": "2026-11-29T03:28:01+01:00",
    "stage": "checks",
@@ -549,6 +544,11 @@
    "t": "2026-11-29T12:19:36+01:00",
    "stage": "publish",
    "msg": "YouTube's daily upload limit reached; uploads pause until Sun 14:19 (phone-verify the channel at youtube.com/verify to raise it)"
+  },
+  {
+   "t": "2026-11-29T14:19:43+01:00",
+   "stage": "publish",
+   "msg": "YouTube's daily upload limit reached; uploads pause until Sun 16:19 (phone-verify the channel at youtube.com/verify to raise it)"
   }
  ]
 }

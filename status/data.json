@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-30T16:15:11+01:00",
+ "generated": "2026-11-30T16:29:51+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "making",
-  "note": "re-rendering waiting videos with the new look",
+  "state": "idle",
+  "note": "220 Shorts queued (30 days); next check soon",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
@@ -76,7 +76,7 @@
    "name": "Publish"
   }
  ],
- "upload_blocked_until": null,
+ "upload_blocked_until": "2026-11-30T18:16+01:00",
  "upcoming": [
   {
    "title": "The Shrimp Eye That Taught a Camera to Spot Cancer (Part 3/3)",
@@ -175,7 +175,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-03T11:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 26.6,
    "url": null,
@@ -188,7 +188,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-03T15:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 27.56,
    "url": null,
@@ -201,7 +201,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-03T19:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 19.33,
    "url": null,
@@ -214,7 +214,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-04T11:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 20.63,
    "url": null,
@@ -227,7 +227,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-04T15:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 17.17,
    "url": null,
@@ -240,7 +240,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-04T19:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 16.85,
    "url": null,
@@ -253,7 +253,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-05T11:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 28.67,
    "url": null,
@@ -266,7 +266,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-05T15:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 27.75,
    "url": null,
@@ -279,7 +279,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-05T19:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 23.77,
    "url": null,
@@ -292,7 +292,7 @@
    "status": "scheduled",
    "publish_at": "2026-12-06T11:00+01:00",
    "published": null,
-   "views": null,
+   "views": 0,
    "avg_pct": null,
    "seconds": 22.57,
    "url": null,
@@ -302,92 +302,92 @@
   {
    "title": "The Desert Beetle That Drinks Fog Off Its Own Back (Part 2/3)",
    "series": "copied",
-   "status": "waiting",
+   "status": "scheduled",
    "publish_at": "2026-12-06T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
    "seconds": 26.22,
    "url": null,
-   "note": "uploads at the next chance",
+   "note": "",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p2.jpg"
   },
   {
    "title": "The Desert Beetle That Drinks Fog Off Its Own Back (Part 3/3)",
    "series": "copied",
-   "status": "waiting",
+   "status": "scheduled",
    "publish_at": "2026-12-06T19:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
    "seconds": 29.18,
    "url": null,
-   "note": "uploads at the next chance",
+   "note": "",
    "poster": "p/2026-11-26-namib-fog-harvesting-surfaces-p3.jpg"
   },
   {
    "title": "The Shell Animal That Ran Ballast Tanks First (Part 1/3)",
    "series": "first",
-   "status": "waiting",
+   "status": "scheduled",
    "publish_at": "2026-12-07T11:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
    "seconds": 29.91,
    "url": null,
-   "note": "uploads at the next chance",
+   "note": "",
    "poster": "p/2026-11-26-nautilus-submarine-ballast-tanks-p1.jpg"
   },
   {
    "title": "The Shell Animal That Ran Ballast Tanks First (Part 2/3)",
    "series": "first",
-   "status": "waiting",
+   "status": "scheduled",
    "publish_at": "2026-12-07T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
    "seconds": 30.51,
    "url": null,
-   "note": "uploads at the next chance",
+   "note": "",
    "poster": "p/2026-11-26-nautilus-submarine-ballast-tanks-p2.jpg"
   },
   {
    "title": "The Shell Animal That Ran Ballast Tanks First (Part 3/3)",
    "series": "first",
-   "status": "waiting",
+   "status": "scheduled",
    "publish_at": "2026-12-07T19:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
    "seconds": 26.28,
    "url": null,
-   "note": "uploads at the next chance",
+   "note": "",
    "poster": "p/2026-11-26-nautilus-submarine-ballast-tanks-p3.jpg"
   },
   {
    "title": "The Fish Protein That Lets Ice Cream Drop Its Fat (Part 1/3)",
    "series": "copied",
-   "status": "waiting",
+   "status": "scheduled",
    "publish_at": "2026-12-08T11:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
    "seconds": 27.01,
    "url": null,
-   "note": "uploads at the next chance",
+   "note": "",
    "poster": "p/2026-11-26-ocean-unilever-ice-structuring-protein-for-ice-c-p1.jpg"
   },
   {
    "title": "The Fish Protein That Lets Ice Cream Drop Its Fat (Part 2/3)",
    "series": "copied",
-   "status": "waiting",
+   "status": "scheduled",
    "publish_at": "2026-12-08T15:00+01:00",
    "published": null,
    "views": null,
    "avg_pct": null,
    "seconds": 25.75,
    "url": null,
-   "note": "uploads at the next chance",
+   "note": "",
    "poster": "p/2026-11-26-ocean-unilever-ice-structuring-protein-for-ice-c-p2.jpg"
   }
  ],
@@ -398,7 +398,7 @@
    "status": "published",
    "publish_at": "2026-11-30T15:00+01:00",
    "published": "2026-11-30T15:00+01:00",
-   "views": 0,
+   "views": 104,
    "avg_pct": null,
    "seconds": 28.37,
    "url": "https://youtube.com/shorts/Vsv_MFOiEEU",
@@ -411,7 +411,7 @@
    "status": "published",
    "publish_at": "2026-11-30T11:00+01:00",
    "published": "2026-11-30T11:00+01:00",
-   "views": 0,
+   "views": 12,
    "avg_pct": null,
    "seconds": 33.71,
    "url": "https://youtube.com/shorts/o_BoMoaKs5I",
@@ -424,7 +424,7 @@
    "status": "published",
    "publish_at": "2026-11-29T19:00+01:00",
    "published": "2026-11-29T19:00+01:00",
-   "views": 0,
+   "views": 1,
    "avg_pct": null,
    "seconds": 82.79,
    "url": "https://youtu.be/8JWFmzsvyio",
@@ -434,15 +434,15 @@
  ],
  "overview": {
   "built": 293,
-  "published": 0,
+  "published": 3,
   "rejected": 26,
-  "waiting_you": 291,
-  "total_views": 0,
-  "median_views": 0,
+  "waiting_you": 288,
+  "total_views": 117,
+  "median_views": 12,
   "by_series": {
    "copied": {
-    "median": 0,
-    "n": 0
+    "median": 12,
+    "n": 3
    },
    "first": {
     "median": 0,
@@ -453,9 +453,9 @@
     "n": 0
    }
   },
-  "hit_rate": null,
+  "hit_rate": 33,
   "avg_pct": null,
-  "subs_per_1k": null,
+  "subs_per_1k": 0.0,
   "topics": 29
  },
  "slots": [
@@ -466,129 +466,129 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-11-29T16:37:26+01:00",
-   "stage": "animate",
-   "msg": "new look: The Moth That Jams Bat Sonar With Clicks (Part 2/3) re-rendered in 60 s (35 left)"
+   "t": "2026-11-30T16:15:16+01:00",
+   "stage": "publish",
+   "msg": "views refreshed for 20 videos"
   },
   {
-   "t": "2026-11-29T16:38:16+01:00",
-   "stage": "animate",
-   "msg": "new look: The Moth That Jams Bat Sonar With Clicks (Part 3/3) re-rendered in 50 s (34 left)"
+   "t": "2026-11-30T16:15:25+01:00",
+   "stage": "publish",
+   "msg": "scheduled The Desert Beetle That Drinks Fog Off Its Own Back (Part 2/3) for 2026-12-06 15:00"
   },
   {
-   "t": "2026-11-29T16:39:20+01:00",
-   "stage": "animate",
-   "msg": "new look: Engineers Inflated a Camera Like a Balloon to Copy a Bug Eye (Part 1/3) re-rendered in 64 s (33 left)"
+   "t": "2026-11-30T16:15:31+01:00",
+   "stage": "publish",
+   "msg": "scheduled The Desert Beetle That Drinks Fog Off Its Own Back (Part 3/3) for 2026-12-06 19:00"
   },
   {
-   "t": "2026-11-29T16:40:10+01:00",
-   "stage": "animate",
-   "msg": "new look: Engineers Inflated a Camera Like a Balloon to Copy a Bug Eye (Part 2/3) re-rendered in 50 s (32 left)"
+   "t": "2026-11-30T16:15:38+01:00",
+   "stage": "publish",
+   "msg": "scheduled The Shell Animal That Ran Ballast Tanks First (Part 1/3) for 2026-12-07 11:00"
   },
   {
-   "t": "2026-11-29T16:41:06+01:00",
-   "stage": "animate",
-   "msg": "new look: Engineers Inflated a Camera Like a Balloon to Copy a Bug Eye (Part 3/3) re-rendered in 56 s (31 left)"
+   "t": "2026-11-30T16:15:44+01:00",
+   "stage": "publish",
+   "msg": "scheduled The Shell Animal That Ran Ballast Tanks First (Part 2/3) for 2026-12-07 15:00"
   },
   {
-   "t": "2026-11-29T16:41:51+01:00",
-   "stage": "animate",
-   "msg": "new look: The Butterfly Trick That Colours Fabric With No Dye (Part 1/3) re-rendered in 44 s (30 left)"
+   "t": "2026-11-30T16:15:52+01:00",
+   "stage": "publish",
+   "msg": "scheduled The Shell Animal That Ran Ballast Tanks First (Part 3/3) for 2026-12-07 19:00"
   },
   {
-   "t": "2026-11-29T16:42:47+01:00",
-   "stage": "animate",
-   "msg": "new look: The Butterfly Trick That Colours Fabric With No Dye (Part 2/3) re-rendered in 56 s (29 left)"
+   "t": "2026-11-30T16:15:57+01:00",
+   "stage": "publish",
+   "msg": "scheduled The Fish Protein That Lets Ice Cream Drop Its Fat (Part 1/3) for 2026-12-08 11:00"
   },
   {
-   "t": "2026-11-29T16:43:42+01:00",
-   "stage": "animate",
-   "msg": "new look: The Butterfly Trick That Colours Fabric With No Dye (Part 3/3) re-rendered in 55 s (28 left)"
+   "t": "2026-11-30T16:16:00+01:00",
+   "stage": "publish",
+   "msg": "scheduled The Fish Protein That Lets Ice Cream Drop Its Fat (Part 2/3) for 2026-12-08 15:00"
   },
   {
-   "t": "2026-11-29T16:44:33+01:00",
-   "stage": "animate",
-   "msg": "new look: Researchers Borrowed Slug Slime to Seal a Pig Heart (Part 1/3) re-rendered in 51 s (27 left)"
+   "t": "2026-11-30T16:16:07+01:00",
+   "stage": "publish",
+   "msg": "scheduled The Fish Protein That Lets Ice Cream Drop Its Fat (Part 3/3) for 2026-12-08 19:00"
   },
   {
-   "t": "2026-11-29T16:45:27+01:00",
-   "stage": "animate",
-   "msg": "new look: Researchers Borrowed Slug Slime to Seal a Pig Heart (Part 2/3) re-rendered in 54 s (26 left)"
+   "t": "2026-11-30T16:16:13+01:00",
+   "stage": "publish",
+   "msg": "scheduled Wasps Made Wood Paper Before People Did (Part 1/3) for 2026-12-09 11:00"
   },
   {
-   "t": "2026-11-29T16:46:15+01:00",
-   "stage": "animate",
-   "msg": "new look: Researchers Borrowed Slug Slime to Seal a Pig Heart (Part 3/3) re-rendered in 48 s (25 left)"
+   "t": "2026-11-30T16:16:20+01:00",
+   "stage": "publish",
+   "msg": "scheduled Wasps Made Wood Paper Before People Did (Part 2/3) for 2026-12-09 15:00"
   },
   {
-   "t": "2026-11-29T16:47:10+01:00",
-   "stage": "animate",
-   "msg": "new look: The Earwig Wing That Folds Like Origami (Part 1/3) re-rendered in 55 s (24 left)"
+   "t": "2026-11-30T16:16:23+01:00",
+   "stage": "publish",
+   "msg": "scheduled Wasps Made Wood Paper Before People Did (Part 3/3) for 2026-12-09 19:00"
   },
   {
-   "t": "2026-11-29T16:48:14+01:00",
-   "stage": "animate",
-   "msg": "new look: The Earwig Wing That Folds Like Origami (Part 2/3) re-rendered in 64 s (23 left)"
+   "t": "2026-11-30T16:16:23+01:00",
+   "stage": "publish",
+   "msg": "YouTube's daily upload limit reached; uploads pause until Mon 18:16 (phone-verify the channel at youtube.com/verify to raise it)"
   },
   {
-   "t": "2026-11-29T16:49:12+01:00",
+   "t": "2026-11-30T16:17:51+01:00",
    "stage": "animate",
-   "msg": "new look: The Earwig Wing That Folds Like Origami (Part 3/3) re-rendered in 58 s (22 left)"
+   "msg": "new look: The Spider That Carries Its Own Scuba Tank Under Water (Part 2/3) re-rendered in 87 s (11 left)"
   },
   {
-   "t": "2026-11-29T16:50:18+01:00",
+   "t": "2026-11-30T16:19:00+01:00",
    "stage": "animate",
-   "msg": "new look: Ants Were Farming 50 Million Years Before Humans (Part 1/3) re-rendered in 66 s (21 left)"
+   "msg": "new look: The Spider That Carries Its Own Scuba Tank Under Water (Part 3/3) re-rendered in 68 s (10 left)"
   },
   {
-   "t": "2026-11-29T16:51:18+01:00",
+   "t": "2026-11-30T16:20:16+01:00",
    "stage": "animate",
-   "msg": "new look: Ants Were Farming 50 Million Years Before Humans (Part 2/3) re-rendered in 60 s (20 left)"
+   "msg": "new look: The Firefly Backside That Made LEDs 55 Percent Brighter (Part 1/3) re-rendered in 76 s (9 left)"
   },
   {
-   "t": "2026-11-29T16:52:15+01:00",
+   "t": "2026-11-30T16:21:18+01:00",
    "stage": "animate",
-   "msg": "new look: Ants Were Farming 50 Million Years Before Humans (Part 3/3) re-rendered in 56 s (19 left)"
+   "msg": "new look: The Firefly Backside That Made LEDs 55 Percent Brighter (Part 2/3) re-rendered in 62 s (8 left)"
   },
   {
-   "t": "2026-11-29T16:53:18+01:00",
+   "t": "2026-11-30T16:22:27+01:00",
    "stage": "animate",
-   "msg": "new look: The Cicada Wing That Shreds Bacteria Without Chemicals (Part 1/3) re-rendered in 64 s (18 left)"
+   "msg": "new look: The Firefly Backside That Made LEDs 55 Percent Brighter (Part 3/3) re-rendered in 68 s (7 left)"
   },
   {
-   "t": "2026-11-29T16:54:23+01:00",
+   "t": "2026-11-30T16:23:21+01:00",
    "stage": "animate",
-   "msg": "new look: The Cicada Wing That Shreds Bacteria Without Chemicals (Part 2/3) re-rendered in 65 s (17 left)"
+   "msg": "new look: The Space Telescope Built From a Lobster's Eye (Part 1/3) re-rendered in 54 s (6 left)"
   },
   {
-   "t": "2026-11-29T16:55:14+01:00",
+   "t": "2026-11-30T16:24:45+01:00",
    "stage": "animate",
-   "msg": "new look: The Cicada Wing That Shreds Bacteria Without Chemicals (Part 3/3) re-rendered in 51 s (16 left)"
+   "msg": "new look: The Space Telescope Built From a Lobster's Eye (Part 2/3) re-rendered in 84 s (5 left)"
   },
   {
-   "t": "2026-11-29T16:56:17+01:00",
+   "t": "2026-11-30T16:26:06+01:00",
    "stage": "animate",
-   "msg": "new look: The Cockroach That Taught a Rescue Robot to Squash Flat (Part 1/3) re-rendered in 62 s (15 left)"
+   "msg": "new look: The Space Telescope Built From a Lobster's Eye (Part 3/3) re-rendered in 81 s (4 left)"
   },
   {
-   "t": "2026-11-29T16:57:19+01:00",
+   "t": "2026-11-30T16:26:53+01:00",
    "stage": "animate",
-   "msg": "new look: The Cockroach That Taught a Rescue Robot to Squash Flat (Part 2/3) re-rendered in 62 s (14 left)"
+   "msg": "new look: The Locust Neuron Being Taught to Drive a Car (Part 1/4) re-rendered in 47 s (3 left)"
   },
   {
-   "t": "2026-11-29T16:58:25+01:00",
+   "t": "2026-11-30T16:27:48+01:00",
    "stage": "animate",
-   "msg": "new look: The Cockroach That Taught a Rescue Robot to Squash Flat (Part 3/3) re-rendered in 67 s (13 left)"
+   "msg": "new look: The Locust Neuron Being Taught to Drive a Car (Part 2/4) re-rendered in 55 s (2 left)"
   },
   {
-   "t": "2026-11-29T16:59:35+01:00",
+   "t": "2026-11-30T16:28:33+01:00",
    "stage": "animate",
-   "msg": "new look: The Spider That Carries Its Own Scuba Tank Under Water (Part 1/3) re-rendered in 70 s (12 left)"
+   "msg": "new look: The Locust Neuron Being Taught to Drive a Car (Part 3/4) re-rendered in 45 s (1 left)"
   },
   {
-   "t": "2026-11-30T16:15:06+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+   "t": "2026-11-30T16:29:49+01:00",
+   "stage": "animate",
+   "msg": "new look: The Locust Neuron Being Taught to Drive a Car (Part 4/4) re-rendered in 76 s (0 left)"
   }
  ]
 }

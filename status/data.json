@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:50:12+01:00",
+ "generated": "2026-12-04T11:00:16+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 2/4)",
-   "series": "first",
-   "status": "scheduled",
-   "publish_at": "2026-12-04T11:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 20.63,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p2.jpg"
-  },
   {
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 3/4)",
    "series": "first",
@@ -389,9 +376,35 @@
    "url": null,
    "note": "",
    "poster": "p/2026-11-26-pitcher-slips-slippery-surfaces-and-ketchup-bott-p3.jpg"
+  },
+  {
+   "title": "The Carnivorous Plant Behind Slippery Ketchup Coatings (Part 4/4)",
+   "series": "copied",
+   "status": "scheduled",
+   "publish_at": "2026-12-12T11:00+01:00",
+   "published": null,
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 20.16,
+   "url": null,
+   "note": "",
+   "poster": "p/2026-11-26-pitcher-slips-slippery-surfaces-and-ketchup-bott-p4.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 2/4)",
+   "series": "first",
+   "status": "published",
+   "publish_at": "2026-12-04T11:00+01:00",
+   "published": "2026-12-04T11:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 20.63,
+   "url": "https://youtube.com/shorts/-zZyC1nFieM",
+   "note": "",
+   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p2.jpg"
+  },
   {
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 1/4)",
    "series": "first",

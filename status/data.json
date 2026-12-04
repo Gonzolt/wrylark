@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:52:27+01:00",
+ "generated": "2026-12-04T15:02:30+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 3/4)",
-   "series": "first",
-   "status": "scheduled",
-   "publish_at": "2026-12-04T15:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 17.17,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p3.jpg"
-  },
   {
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 4/4)",
    "series": "first",
@@ -389,9 +376,35 @@
    "url": null,
    "note": "",
    "poster": "p/2026-11-26-pitcher-slips-slippery-surfaces-and-ketchup-bott-p4.jpg"
+  },
+  {
+   "title": "The Fish That Taught a Robot to Let Go Underwater (Part 1/3)",
+   "series": "copied",
+   "status": "scheduled",
+   "publish_at": "2026-12-12T15:00+01:00",
+   "published": null,
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 30.61,
+   "url": null,
+   "note": "",
+   "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p1.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 3/4)",
+   "series": "first",
+   "status": "published",
+   "publish_at": "2026-12-04T15:00+01:00",
+   "published": "2026-12-04T15:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 17.17,
+   "url": "https://youtube.com/shorts/BiV69APe8F8",
+   "note": "",
+   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p3.jpg"
+  },
   {
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 2/4)",
    "series": "first",

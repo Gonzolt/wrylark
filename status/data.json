@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:53:02+01:00",
+ "generated": "2026-12-05T09:00:04+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 4/4)",
-   "series": "first",
-   "status": "scheduled",
-   "publish_at": "2026-12-04T19:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 16.85,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p4.jpg"
-  },
   {
    "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 1/3)",
    "series": "copied",
@@ -389,9 +376,35 @@
    "url": null,
    "note": "",
    "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p1.jpg"
+  },
+  {
+   "title": "The Fish That Taught a Robot to Let Go Underwater (Part 2/3)",
+   "series": "copied",
+   "status": "scheduled",
+   "publish_at": "2026-12-12T19:00+01:00",
+   "published": null,
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 26.56,
+   "url": null,
+   "note": "",
+   "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p2.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 4/4)",
+   "series": "first",
+   "status": "published",
+   "publish_at": "2026-12-04T19:00+01:00",
+   "published": "2026-12-04T19:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 16.85,
+   "url": "https://youtube.com/shorts/miXLcOyIgMo",
+   "note": "",
+   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p4.jpg"
+  },
   {
    "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 3/4)",
    "series": "first",
@@ -624,11 +637,6 @@
   {
    "t": "2026-12-04T15:42:51+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-glass-fibre-optics-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-04T15:42:51+01:00",
-   "stage": "publish",
    "msg": "upload failed for 2026-11-26-glass-fibre-optics-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
@@ -745,6 +753,11 @@
    "t": "2026-12-04T15:43:00+01:00",
    "stage": null,
    "msg": "producer: run failed (YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again); retrying in 60 min"
+  },
+  {
+   "t": "2026-12-05T09:00:03+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

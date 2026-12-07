@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:06:40+01:00",
+ "generated": "2026-12-07T23:30:26+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Shell Animal That Ran Ballast Tanks First (Part 3/3)",
-   "series": "first",
-   "status": "scheduled",
-   "publish_at": "2026-12-07T19:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 26.28,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-nautilus-submarine-ballast-tanks-p3.jpg"
-  },
   {
    "title": "The Fish Protein That Lets Ice Cream Drop Its Fat (Part 1/3)",
    "series": "copied",
@@ -389,9 +376,35 @@
    "url": null,
    "note": "",
    "poster": "p/2026-11-26-shark-sharklet-bacteria-resistant-surfaces-p1.jpg"
+  },
+  {
+   "title": "The Navy Hull Test That Led to Shark-Skin Hospital Plastic (Part 2/3)",
+   "series": "copied",
+   "status": "scheduled",
+   "publish_at": "2026-12-15T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 27.41,
+   "url": null,
+   "note": "",
+   "poster": "p/2026-11-26-shark-sharklet-bacteria-resistant-surfaces-p2.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Shell Animal That Ran Ballast Tanks First (Part 3/3)",
+   "series": "first",
+   "status": "published",
+   "publish_at": "2026-12-07T19:00+01:00",
+   "published": "2026-12-07T19:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 26.28,
+   "url": "https://youtube.com/shorts/-0RBhmD6ajY",
+   "note": "",
+   "poster": "p/2026-11-26-nautilus-submarine-ballast-tanks-p3.jpg"
+  },
   {
    "title": "The Shell Animal That Ran Ballast Tanks First (Part 2/3)",
    "series": "first",
@@ -741,11 +754,6 @@
   {
    "t": "2026-12-07T16:56:28+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-glass-fibre-optics-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-07T16:56:28+01:00",
-   "stage": "publish",
    "msg": "upload failed for 2026-11-26-glass-fibre-optics-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
@@ -862,6 +870,11 @@
    "t": "2026-12-07T16:56:36+01:00",
    "stage": null,
    "msg": "producer: run failed (YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again); retrying in 60 min"
+  },
+  {
+   "t": "2026-12-07T23:30:08+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

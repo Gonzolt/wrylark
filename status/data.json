@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:30:26+01:00",
+ "generated": "2026-12-08T16:28:13+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,32 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Fish Protein That Lets Ice Cream Drop Its Fat (Part 1/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-08T11:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 27.01,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-ocean-unilever-ice-structuring-protein-for-ice-c-p1.jpg"
-  },
-  {
-   "title": "The Fish Protein That Lets Ice Cream Drop Its Fat (Part 2/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-08T15:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 25.75,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-ocean-unilever-ice-structuring-protein-for-ice-c-p2.jpg"
-  },
   {
    "title": "The Fish Protein That Lets Ice Cream Drop Its Fat (Part 3/3)",
    "series": "copied",
@@ -389,9 +363,61 @@
    "url": null,
    "note": "",
    "poster": "p/2026-11-26-shark-sharklet-bacteria-resistant-surfaces-p2.jpg"
+  },
+  {
+   "title": "The Navy Hull Test That Led to Shark-Skin Hospital Plastic (Part 3/3)",
+   "series": "copied",
+   "status": "scheduled",
+   "publish_at": "2026-12-16T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 29.89,
+   "url": null,
+   "note": "",
+   "poster": "p/2026-11-26-shark-sharklet-bacteria-resistant-surfaces-p3.jpg"
+  },
+  {
+   "title": "The Bird That Sews Its Nest With a Beak Shaped Like a Needle (Part 1/3)",
+   "series": "first",
+   "status": "scheduled",
+   "publish_at": "2026-12-16T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 26.52,
+   "url": null,
+   "note": "",
+   "poster": "p/2026-11-26-tailorbird-sewing-p1.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Fish Protein That Lets Ice Cream Drop Its Fat (Part 2/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-08T15:00+01:00",
+   "published": "2026-12-08T15:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 25.75,
+   "url": "https://youtube.com/shorts/iAhAUhBZwQk",
+   "note": "",
+   "poster": "p/2026-11-26-ocean-unilever-ice-structuring-protein-for-ice-c-p2.jpg"
+  },
+  {
+   "title": "The Fish Protein That Lets Ice Cream Drop Its Fat (Part 1/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-08T11:00+01:00",
+   "published": "2026-12-08T11:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 27.01,
+   "url": "https://youtube.com/shorts/Q3Lyf2Z9bgg",
+   "note": "",
+   "poster": "p/2026-11-26-ocean-unilever-ice-structuring-protein-for-ice-c-p1.jpg"
+  },
   {
    "title": "The Shell Animal That Ran Ballast Tanks First (Part 3/3)",
    "series": "first",
@@ -720,19 +746,19 @@
  ],
  "overview": {
   "built": 301,
-  "published": 24,
+  "published": 25,
   "rejected": 26,
-  "waiting_you": 275,
+  "waiting_you": 274,
   "total_views": 1794,
-  "median_views": 0.0,
+  "median_views": 0,
   "by_series": {
    "copied": {
     "median": 0.0,
     "n": 18
    },
    "first": {
-    "median": 0.0,
-    "n": 6
+    "median": 0,
+    "n": 7
    },
    "said-no": {
     "median": 0,
@@ -752,127 +778,127 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-07T16:56:28+01:00",
+   "t": "2026-12-07T23:30:43+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-glass-fibre-optics-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+   "msg": "upload failed for 2026-11-27-eagle-aircraft-winglets-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T16:56:28+01:00",
+   "t": "2026-12-07T23:30:43+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+   "msg": "upload failed for 2026-11-27-eagle-aircraft-winglets-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T16:56:29+01:00",
+   "t": "2026-12-07T23:30:43+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+   "msg": "upload failed for 2026-11-27-hummingbird-the-helicopter-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T16:56:29+01:00",
+   "t": "2026-12-07T23:30:44+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+   "msg": "upload failed for 2026-11-27-hummingbird-the-helicopter-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T16:56:29+01:00",
+   "t": "2026-12-07T23:30:44+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+   "msg": "upload failed for 2026-11-27-hummingbird-the-helicopter-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T16:56:29+01:00",
+   "t": "2026-12-07T23:30:44+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p5: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+   "msg": "upload failed for 2026-11-17-bats-sonar-millions-of-years-before-the-navy-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days)…"
   },
   {
-   "t": "2026-12-07T16:56:29+01:00",
+   "t": "2026-12-07T23:30:44+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p6: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+   "msg": "upload failed for 2026-11-17-bats-sonar-millions-of-years-before-the-navy-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days)…"
   },
   {
-   "t": "2026-12-07T16:56:29+01:00",
+   "t": "2026-12-07T23:30:44+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p7: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+   "msg": "upload failed for 2026-11-17-bats-sonar-millions-of-years-before-the-navy-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days)…"
   },
   {
-   "t": "2026-12-07T16:56:30+01:00",
+   "t": "2026-12-07T23:30:45+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
+   "msg": "upload failed for 2026-11-20-slime-rail-network-design-algorithm-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect…"
   },
   {
-   "t": "2026-12-07T16:56:30+01:00",
+   "t": "2026-12-07T23:30:45+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
+   "msg": "upload failed for 2026-11-20-slime-rail-network-design-algorithm-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect…"
   },
   {
-   "t": "2026-12-07T16:56:30+01:00",
+   "t": "2026-12-07T23:30:45+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
+   "msg": "upload failed for 2026-11-20-slime-rail-network-design-algorithm-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect…"
   },
   {
-   "t": "2026-12-07T16:56:30+01:00",
+   "t": "2026-12-07T23:30:45+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
+   "msg": "upload failed for 2026-11-20-cone-ziconotide-prialt-painkiller-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect a…"
   },
   {
-   "t": "2026-12-07T16:56:30+01:00",
+   "t": "2026-12-07T23:30:45+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
+   "msg": "upload failed for 2026-11-20-cone-ziconotide-prialt-painkiller-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect a…"
   },
   {
-   "t": "2026-12-07T16:56:30+01:00",
+   "t": "2026-12-07T23:30:46+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
+   "msg": "upload failed for 2026-11-20-cone-ziconotide-prialt-painkiller-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect a…"
   },
   {
-   "t": "2026-12-07T16:56:31+01:00",
+   "t": "2026-12-07T23:30:46+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
+   "msg": "upload failed for 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-07T16:56:31+01:00",
+   "t": "2026-12-07T23:30:46+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
+   "msg": "upload failed for 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-07T16:56:31+01:00",
+   "t": "2026-12-07T23:30:46+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
+   "msg": "upload failed for 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-07T16:56:31+01:00",
+   "t": "2026-12-07T23:30:46+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
+   "msg": "upload failed for 2026-11-21-burdock-velcro-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T16:56:31+01:00",
+   "t": "2026-12-07T23:30:46+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
+   "msg": "upload failed for 2026-11-21-burdock-velcro-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T16:56:31+01:00",
+   "t": "2026-12-07T23:30:47+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p5: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
+   "msg": "upload failed for 2026-11-21-burdock-velcro-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T16:56:32+01:00",
+   "t": "2026-12-07T23:30:47+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p6: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
+   "msg": "upload failed for 2026-11-21-termite-the-eastgate-centre-in-harare-cooled-wit-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-07T16:56:32+01:00",
+   "t": "2026-12-07T23:30:47+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p7: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
+   "msg": "upload failed for 2026-11-21-termite-the-eastgate-centre-in-harare-cooled-wit-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-07T16:56:35+01:00",
-   "stage": "research",
-   "msg": "long-form from The Shrimp Eye That Taught a Camera to Spot Cancer"
+   "t": "2026-12-07T23:30:47+01:00",
+   "stage": "publish",
+   "msg": "upload failed for 2026-11-21-termite-the-eastgate-centre-in-harare-cooled-wit-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-07T16:56:36+01:00",
-   "stage": null,
-   "msg": "producer: run failed (YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again); retrying in 60 min"
+   "t": "2026-12-07T23:30:47+01:00",
+   "stage": "publish",
+   "msg": "upload failed for 2026-11-25-tiger-radar-sonar-jamming-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-07T23:30:08+01:00",
+   "t": "2026-12-08T16:28:10+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }

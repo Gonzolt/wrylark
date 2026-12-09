@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:31:44+01:00",
+ "generated": "2026-12-09T15:01:56+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "Wasps Made Wood Paper Before People Did (Part 2/3)",
-   "series": "first",
-   "status": "scheduled",
-   "publish_at": "2026-12-09T15:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 34.82,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-paper-wood-pulp-paper-p2.jpg"
-  },
   {
    "title": "Wasps Made Wood Paper Before People Did (Part 3/3)",
    "series": "first",
@@ -389,9 +376,35 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-26-tailorbird-sewing-p3.jpg"
+  },
+  {
+   "title": "The 68 Milligram Robot That Jumps Off Water (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-17T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 26.77,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-26-water-jumping-water-surface-microrobot-p1.jpg"
   }
  ],
  "published": [
+  {
+   "title": "Wasps Made Wood Paper Before People Did (Part 2/3)",
+   "series": "first",
+   "status": "published",
+   "publish_at": "2026-12-09T15:00+01:00",
+   "published": "2026-12-09T15:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 34.82,
+   "url": "https://youtube.com/shorts/pOVVnoM2lPw",
+   "note": "",
+   "poster": "p/2026-11-26-paper-wood-pulp-paper-p2.jpg"
+  },
   {
    "title": "Wasps Made Wood Paper Before People Did (Part 1/3)",
    "series": "first",

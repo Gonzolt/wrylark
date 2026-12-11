@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-11T18:24:44+01:00",
+ "generated": "2026-12-11T18:40:57+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "making",
-  "note": "long-form from 2026-11-26-mantis-polarization-camera-that-spots-cancer",
+  "state": "backing off",
+  "note": "YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0487",
+  "id": "run-0489",
   "title": "How a Mantis Shrimp's Eye Became a Camera That Spots Cancer",
   "series": "copied",
   "state": "failed",
   "stage": null,
-  "started": "2026-12-11T18:18:34+01:00",
-  "ended": "2026-12-11T18:18:35+01:00",
+  "started": "2026-12-11T18:30:50+01:00",
+  "ended": "2026-12-11T18:30:51+01:00",
   "stages": {
    "research": {
     "state": "wait"
@@ -817,129 +817,129 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-11T18:24:26+01:00",
-   "stage": "publish",
-   "msg": "upload failed for 2026-11-26-geese-airbus-fello-fly-formation-flights-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); co…"
-  },
-  {
-   "t": "2026-12-11T18:24:26+01:00",
-   "stage": "publish",
-   "msg": "upload failed for 2026-11-26-glass-fibre-optics-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-11T18:24:26+01:00",
+   "t": "2026-12-11T18:30:38+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-glass-fibre-optics-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:27+01:00",
+   "t": "2026-12-11T18:30:38+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-glass-fibre-optics-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:27+01:00",
+   "t": "2026-12-11T18:30:38+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:27+01:00",
+   "t": "2026-12-11T18:30:39+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:27+01:00",
+   "t": "2026-12-11T18:30:39+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:28+01:00",
+   "t": "2026-12-11T18:30:39+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:28+01:00",
+   "t": "2026-12-11T18:30:39+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p5: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:28+01:00",
+   "t": "2026-12-11T18:30:39+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p6: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:28+01:00",
+   "t": "2026-12-11T18:30:40+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p7: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-11T18:24:28+01:00",
+   "t": "2026-12-11T18:30:40+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-11T18:24:29+01:00",
+   "t": "2026-12-11T18:30:40+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-11T18:24:29+01:00",
+   "t": "2026-12-11T18:30:40+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-11T18:24:29+01:00",
+   "t": "2026-12-11T18:30:40+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
   },
   {
-   "t": "2026-12-11T18:24:29+01:00",
+   "t": "2026-12-11T18:30:41+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
   },
   {
-   "t": "2026-12-11T18:24:30+01:00",
+   "t": "2026-12-11T18:30:41+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
   },
   {
-   "t": "2026-12-11T18:24:30+01:00",
+   "t": "2026-12-11T18:30:41+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
   },
   {
-   "t": "2026-12-11T18:24:30+01:00",
+   "t": "2026-12-11T18:30:41+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-11T18:24:30+01:00",
+   "t": "2026-12-11T18:30:42+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-11T18:24:30+01:00",
+   "t": "2026-12-11T18:30:42+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-11T18:24:31+01:00",
+   "t": "2026-12-11T18:30:42+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-11T18:24:31+01:00",
+   "t": "2026-12-11T18:30:42+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p5: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-11T18:24:31+01:00",
+   "t": "2026-12-11T18:30:42+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p6: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-11T18:24:31+01:00",
+   "t": "2026-12-11T18:30:43+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p7: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
+  },
+  {
+   "t": "2026-12-11T18:30:50+01:00",
+   "stage": "research",
+   "msg": "long-form from The Shrimp Eye That Taught a Camera to Spot Cancer"
+  },
+  {
+   "t": "2026-12-11T18:30:51+01:00",
+   "stage": null,
+   "msg": "producer: run failed (YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again); retrying in 60 min"
   }
  ]
 }

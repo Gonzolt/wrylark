@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:40:57+01:00",
+ "generated": "2026-12-11T19:01:07+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Carnivorous Plant Behind Slippery Ketchup Coatings (Part 3/4)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-11T19:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 15.4,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-pitcher-slips-slippery-surfaces-and-ketchup-bott-p3.jpg"
-  },
   {
    "title": "The Carnivorous Plant Behind Slippery Ketchup Coatings (Part 4/4)",
    "series": "copied",
@@ -389,9 +376,35 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-bat-incendiary-bat-bomb-project-x-ray-p1.jpg"
+  },
+  {
+   "title": "The US Strapped Bombs to Bats and Burned Its Own Airfield (Part 2/3)",
+   "series": "said-no",
+   "status": "waiting",
+   "publish_at": "2026-12-19T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 33.05,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-bat-incendiary-bat-bomb-project-x-ray-p2.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Carnivorous Plant Behind Slippery Ketchup Coatings (Part 3/4)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-11T19:00+01:00",
+   "published": "2026-12-11T19:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 15.4,
+   "url": "https://youtube.com/shorts/hU5Q_iDK2I0",
+   "note": "",
+   "poster": "p/2026-11-26-pitcher-slips-slippery-surfaces-and-ketchup-bott-p3.jpg"
+  },
   {
    "title": "The Carnivorous Plant Behind Slippery Ketchup Coatings (Part 2/4)",
    "series": "copied",
@@ -768,19 +781,6 @@
    "url": "https://youtube.com/shorts/VPIenoun4Cw",
    "note": "",
    "poster": "p/2026-11-26-lotus-lotusan-self-cleaning-facade-paint-p3.jpg"
-  },
-  {
-   "title": "The Paint That Cleans Itself, Copied From a Lotus Leaf (Part 2/3)",
-   "series": "copied",
-   "status": "published",
-   "publish_at": "2026-12-01T19:00+01:00",
-   "published": "2026-12-01T19:00+01:00",
-   "views": 48,
-   "avg_pct": null,
-   "seconds": 24.7,
-   "url": "https://youtube.com/shorts/PjAnuU0_auA",
-   "note": "",
-   "poster": "p/2026-11-26-lotus-lotusan-self-cleaning-facade-paint-p2.jpg"
   }
  ],
  "overview": {

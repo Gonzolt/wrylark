@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:56:21+01:00",
+ "generated": "2026-12-13T09:00:06+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,32 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Fish That Taught a Robot to Let Go Underwater (Part 1/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-12T15:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 30.61,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p1.jpg"
-  },
-  {
-   "title": "The Fish That Taught a Robot to Let Go Underwater (Part 2/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-12T19:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 26.56,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p2.jpg"
-  },
   {
    "title": "The Fish That Taught a Robot to Let Go Underwater (Part 3/3)",
    "series": "copied",
@@ -389,9 +363,61 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-bat-incendiary-bat-bomb-project-x-ray-p3.jpg"
+  },
+  {
+   "title": "The Bat Trick Behind a Cane That Warns Blind Walkers (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-20T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 34.56,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-bat-the-ultracane-for-blind-walkers-p1.jpg"
+  },
+  {
+   "title": "The Bat Trick Behind a Cane That Warns Blind Walkers (Part 2/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-20T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 30.76,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-bat-the-ultracane-for-blind-walkers-p2.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Fish That Taught a Robot to Let Go Underwater (Part 2/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-12T19:00+01:00",
+   "published": "2026-12-12T19:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 26.56,
+   "url": "https://youtube.com/shorts/T43G95VAvxY",
+   "note": "",
+   "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p2.jpg"
+  },
+  {
+   "title": "The Fish That Taught a Robot to Let Go Underwater (Part 1/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-12T15:00+01:00",
+   "published": "2026-12-12T15:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 30.61,
+   "url": "https://youtube.com/shorts/AWLvUvy-1wQ",
+   "note": "",
+   "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p1.jpg"
+  },
   {
    "title": "The Carnivorous Plant Behind Slippery Ketchup Coatings (Part 4/4)",
    "series": "copied",
@@ -755,32 +781,6 @@
    "url": "https://youtube.com/shorts/dgelAu0n8E8",
    "note": "",
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p2.jpg"
-  },
-  {
-   "title": "Lockheed Built a Drone Shaped Like a Falling Maple Seed (Part 1/3)",
-   "series": "copied",
-   "status": "published",
-   "publish_at": "2026-12-02T19:00+01:00",
-   "published": "2026-12-02T19:00+01:00",
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 29.95,
-   "url": "https://youtube.com/shorts/OSWgbMbmJ20",
-   "note": "",
-   "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p1.jpg"
-  },
-  {
-   "title": "Lockheed Built a Drone Shaped Like a Falling Maple Seed",
-   "series": "copied",
-   "status": "published",
-   "publish_at": "2026-12-02T15:00+01:00",
-   "published": "2026-12-02T15:00+01:00",
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 77.55,
-   "url": "https://youtu.be/5Cblm0g6lyA",
-   "note": "",
-   "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone.jpg"
   }
  ],
  "overview": {
@@ -816,11 +816,6 @@
  ],
  "topics_left": 29,
  "log": [
-  {
-   "t": "2026-12-12T14:46:03+01:00",
-   "stage": "publish",
-   "msg": "upload failed for 2026-11-26-glass-fibre-optics-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
   {
    "t": "2026-12-12T14:46:03+01:00",
    "stage": "publish",
@@ -940,6 +935,11 @@
    "t": "2026-12-12T14:46:17+01:00",
    "stage": null,
    "msg": "producer: run failed (YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again); retrying in 60 min"
+  },
+  {
+   "t": "2026-12-13T09:00:05+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

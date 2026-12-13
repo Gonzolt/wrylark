@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:28:06+01:00",
+ "generated": "2026-12-13T11:08:14+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Fish That Taught a Robot to Let Go Underwater (Part 3/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-13T11:00+01:00",
-   "published": null,
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 22.08,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p3.jpg"
-  },
   {
    "title": "The Bird Feather Behind the Darkest Fabric Ever Made (Part 1/3)",
    "series": "copied",
@@ -389,9 +376,35 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-bat-the-ultracane-for-blind-walkers-p2.jpg"
+  },
+  {
+   "title": "The Bat Trick Behind a Cane That Warns Blind Walkers (Part 3/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-21T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 24.43,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-bat-the-ultracane-for-blind-walkers-p3.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Fish That Taught a Robot to Let Go Underwater (Part 3/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-13T11:00+01:00",
+   "published": "2026-12-13T11:00+01:00",
+   "views": 0,
+   "avg_pct": null,
+   "seconds": 22.08,
+   "url": "https://youtube.com/shorts/d9iAlahyeYA",
+   "note": "",
+   "poster": "p/2026-11-26-remora-reversible-underwater-suction-disc-robot-p3.jpg"
+  },
   {
    "title": "The Fish That Taught a Robot to Let Go Underwater (Part 2/3)",
    "series": "copied",
@@ -768,19 +781,6 @@
    "url": "https://youtube.com/shorts/XQHxTcT4GFI",
    "note": "",
    "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p3.jpg"
-  },
-  {
-   "title": "Lockheed Built a Drone Shaped Like a Falling Maple Seed (Part 2/3)",
-   "series": "copied",
-   "status": "published",
-   "publish_at": "2026-12-03T11:00+01:00",
-   "published": "2026-12-03T11:00+01:00",
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 26.6,
-   "url": "https://youtube.com/shorts/dgelAu0n8E8",
-   "note": "",
-   "poster": "p/2026-11-26-maple-the-samarai-single-wing-drone-p2.jpg"
   }
  ],
  "overview": {

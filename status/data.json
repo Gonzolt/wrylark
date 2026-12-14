@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:16:38+01:00",
+ "generated": "2026-12-14T18:51:50+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -8,13 +8,13 @@
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0518",
+  "id": "run-0519",
   "title": "How a Mantis Shrimp's Eye Became a Camera That Spots Cancer",
   "series": "copied",
   "state": "failed",
   "stage": null,
-  "started": "2026-12-13T14:20:21+01:00",
-  "ended": "2026-12-13T14:20:21+01:00",
+  "started": "2026-12-13T20:18:23+01:00",
+  "ended": "2026-12-13T20:18:24+01:00",
   "stages": {
    "research": {
     "state": "wait"
@@ -78,32 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Bird Feather Behind the Darkest Fabric Ever Made (Part 3/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-14T11:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 26.82,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-riflebird-ultra-black-fabric-p3.jpg"
-  },
-  {
-   "title": "The Worm That Glues Sand Underwater and Fixes Bones (Part 1/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-14T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 33.58,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-sandcastle-underwater-surgical-bone-and-membrane-p1.jpg"
-  },
   {
    "title": "The Worm That Glues Sand Underwater and Fixes Bones (Part 2/3)",
    "series": "copied",
@@ -389,9 +363,61 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-blue-formaldehyde-free-plywood-adhesive-p2.jpg"
+  },
+  {
+   "title": "The Mussel Glue That Replaced Toxic Plywood Adhesive (Part 3/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-22T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 28.63,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-blue-formaldehyde-free-plywood-adhesive-p3.jpg"
+  },
+  {
+   "title": "Mercedes Built a Car by Copying a Fish Shaped Like a Box (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-22T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 29.16,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-boxfish-the-mercedes-benz-bionic-concept-car-p1.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Worm That Glues Sand Underwater and Fixes Bones (Part 1/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-14T15:00+01:00",
+   "published": "2026-12-14T15:00+01:00",
+   "views": null,
+   "avg_pct": null,
+   "seconds": 33.58,
+   "url": "https://youtube.com/shorts/_UBMbbOXkQU",
+   "note": "",
+   "poster": "p/2026-11-26-sandcastle-underwater-surgical-bone-and-membrane-p1.jpg"
+  },
+  {
+   "title": "The Bird Feather Behind the Darkest Fabric Ever Made (Part 3/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-14T11:00+01:00",
+   "published": "2026-12-14T11:00+01:00",
+   "views": null,
+   "avg_pct": null,
+   "seconds": 26.82,
+   "url": "https://youtube.com/shorts/rYHTjn9u7YQ",
+   "note": "",
+   "poster": "p/2026-11-26-riflebird-ultra-black-fabric-p3.jpg"
+  },
   {
    "title": "The Bird Feather Behind the Darkest Fabric Ever Made (Part 2/3)",
    "series": "copied",
@@ -755,45 +781,19 @@
    "url": "https://youtube.com/shorts/miXLcOyIgMo",
    "note": "",
    "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p4.jpg"
-  },
-  {
-   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 3/4)",
-   "series": "first",
-   "status": "published",
-   "publish_at": "2026-12-04T15:00+01:00",
-   "published": "2026-12-04T15:00+01:00",
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 17.17,
-   "url": "https://youtube.com/shorts/BiV69APe8F8",
-   "note": "",
-   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p3.jpg"
-  },
-  {
-   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 2/4)",
-   "series": "first",
-   "status": "published",
-   "publish_at": "2026-12-04T11:00+01:00",
-   "published": "2026-12-04T11:00+01:00",
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 20.63,
-   "url": "https://youtube.com/shorts/-zZyC1nFieM",
-   "note": "",
-   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p2.jpg"
   }
  ],
  "overview": {
   "built": 301,
-  "published": 40,
+  "published": 43,
   "rejected": 26,
-  "waiting_you": 259,
+  "waiting_you": 256,
   "total_views": 1794,
-  "median_views": 0.0,
+  "median_views": 0,
   "by_series": {
    "copied": {
-    "median": 0.0,
-    "n": 30
+    "median": 0,
+    "n": 31
    },
    "first": {
     "median": 0.0,
@@ -817,127 +817,127 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-13T14:20:12+01:00",
+   "t": "2026-12-13T20:18:07+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-glass-fibre-optics-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-13T14:20:12+01:00",
+   "t": "2026-12-13T20:18:08+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-13T14:20:13+01:00",
+   "t": "2026-12-13T20:18:08+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-13T14:20:13+01:00",
+   "t": "2026-12-13T20:18:09+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-13T14:20:13+01:00",
+   "t": "2026-12-13T20:18:09+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-13T14:20:13+01:00",
+   "t": "2026-12-13T20:18:10+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p5: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-13T14:20:13+01:00",
+   "t": "2026-12-13T20:18:10+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p6: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-13T14:20:13+01:00",
+   "t": "2026-12-13T20:18:11+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p7: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
-   "t": "2026-12-13T14:20:14+01:00",
+   "t": "2026-12-13T20:18:11+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-13T14:20:14+01:00",
+   "t": "2026-12-13T20:18:12+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-13T14:20:14+01:00",
+   "t": "2026-12-13T20:18:13+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-lobster-lobster-eye-x-ray-telescope-einstein-pro-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 d…"
   },
   {
-   "t": "2026-12-13T14:20:14+01:00",
+   "t": "2026-12-13T20:18:13+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
   },
   {
-   "t": "2026-12-13T14:20:14+01:00",
+   "t": "2026-12-13T20:18:14+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
   },
   {
-   "t": "2026-12-13T14:20:14+01:00",
+   "t": "2026-12-13T20:18:14+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
   },
   {
-   "t": "2026-12-13T14:20:15+01:00",
+   "t": "2026-12-13T20:18:14+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-11-26-locust-collision-avoidance-sensor-for-cars-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); …"
   },
   {
-   "t": "2026-12-13T14:20:15+01:00",
+   "t": "2026-12-13T20:18:15+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-13T14:20:15+01:00",
+   "t": "2026-12-13T20:18:17+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-13T14:20:15+01:00",
+   "t": "2026-12-13T20:18:17+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-13T14:20:15+01:00",
+   "t": "2026-12-13T20:18:18+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p4: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-13T14:20:15+01:00",
+   "t": "2026-12-13T20:18:18+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p5: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-13T14:20:16+01:00",
+   "t": "2026-12-13T20:18:19+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p6: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-13T14:20:16+01:00",
+   "t": "2026-12-13T20:18:19+01:00",
    "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p7: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
-   "t": "2026-12-13T14:20:21+01:00",
+   "t": "2026-12-13T20:18:23+01:00",
    "stage": "research",
    "msg": "long-form from The Shrimp Eye That Taught a Camera to Spot Cancer"
   },
   {
-   "t": "2026-12-13T14:20:21+01:00",
+   "t": "2026-12-13T20:18:24+01:00",
    "stage": null,
-   "msg": "producer: run failed (YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again); retrying in 60 min"
+   "msg": "producer: run failed (YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again); retrying in 5 min"
   },
   {
-   "t": "2026-12-13T20:16:34+01:00",
+   "t": "2026-12-14T18:51:47+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }

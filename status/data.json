@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:51:50+01:00",
+ "generated": "2026-12-15T16:07:59+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,45 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Worm That Glues Sand Underwater and Fixes Bones (Part 2/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-14T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 28.69,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-sandcastle-underwater-surgical-bone-and-membrane-p2.jpg"
-  },
-  {
-   "title": "The Worm That Glues Sand Underwater and Fixes Bones (Part 3/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-15T11:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 29.16,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-sandcastle-underwater-surgical-bone-and-membrane-p3.jpg"
-  },
-  {
-   "title": "The Navy Hull Test That Led to Shark-Skin Hospital Plastic (Part 1/3)",
-   "series": "copied",
-   "status": "scheduled",
-   "publish_at": "2026-12-15T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 26.92,
-   "url": null,
-   "note": "",
-   "poster": "p/2026-11-26-shark-sharklet-bacteria-resistant-surfaces-p1.jpg"
-  },
   {
    "title": "The Navy Hull Test That Led to Shark-Skin Hospital Plastic (Part 2/3)",
    "series": "copied",
@@ -389,9 +350,87 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-boxfish-the-mercedes-benz-bionic-concept-car-p1.jpg"
+  },
+  {
+   "title": "Mercedes Built a Car by Copying a Fish Shaped Like a Box (Part 2/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-22T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 29.16,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-boxfish-the-mercedes-benz-bionic-concept-car-p2.jpg"
+  },
+  {
+   "title": "Mercedes Built a Car by Copying a Fish Shaped Like a Box (Part 3/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-23T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 27.26,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-boxfish-the-mercedes-benz-bionic-concept-car-p3.jpg"
+  },
+  {
+   "title": "The Bird Wingtip That Became the Bent Tip on Airliners (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-23T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 32.81,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-eagle-aircraft-winglets-p1.jpg"
   }
  ],
  "published": [
+  {
+   "title": "The Navy Hull Test That Led to Shark-Skin Hospital Plastic (Part 1/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-15T15:00+01:00",
+   "published": "2026-12-15T15:00+01:00",
+   "views": null,
+   "avg_pct": null,
+   "seconds": 26.92,
+   "url": "https://youtube.com/shorts/pYXUcPr6Be8",
+   "note": "",
+   "poster": "p/2026-11-26-shark-sharklet-bacteria-resistant-surfaces-p1.jpg"
+  },
+  {
+   "title": "The Worm That Glues Sand Underwater and Fixes Bones (Part 3/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-15T11:00+01:00",
+   "published": "2026-12-15T11:00+01:00",
+   "views": null,
+   "avg_pct": null,
+   "seconds": 29.16,
+   "url": "https://youtube.com/shorts/nSllVfYf664",
+   "note": "",
+   "poster": "p/2026-11-26-sandcastle-underwater-surgical-bone-and-membrane-p3.jpg"
+  },
+  {
+   "title": "The Worm That Glues Sand Underwater and Fixes Bones (Part 2/3)",
+   "series": "copied",
+   "status": "published",
+   "publish_at": "2026-12-14T19:00+01:00",
+   "published": "2026-12-14T19:00+01:00",
+   "views": null,
+   "avg_pct": null,
+   "seconds": 28.69,
+   "url": "https://youtube.com/shorts/DE6godtM3iA",
+   "note": "",
+   "poster": "p/2026-11-26-sandcastle-underwater-surgical-bone-and-membrane-p2.jpg"
+  },
   {
    "title": "The Worm That Glues Sand Underwater and Fixes Bones (Part 1/3)",
    "series": "copied",
@@ -742,52 +781,13 @@
    "url": "https://youtube.com/shorts/NCe1pITGX90",
    "note": "",
    "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p3.jpg"
-  },
-  {
-   "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 2/3)",
-   "series": "copied",
-   "status": "published",
-   "publish_at": "2026-12-05T15:00+01:00",
-   "published": "2026-12-05T15:00+01:00",
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 27.75,
-   "url": "https://youtube.com/shorts/5a-bDYoj4Os",
-   "note": "",
-   "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p2.jpg"
-  },
-  {
-   "title": "Solar Panels Got Better by Copying the Eye of a Moth (Part 1/3)",
-   "series": "copied",
-   "status": "published",
-   "publish_at": "2026-12-05T11:00+01:00",
-   "published": "2026-12-05T11:00+01:00",
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 28.67,
-   "url": "https://youtube.com/shorts/q6d7fMu5Lyg",
-   "note": "",
-   "poster": "p/2026-11-26-moth-anti-reflective-solar-panel-coatings-p1.jpg"
-  },
-  {
-   "title": "The Ants That Treat Infected Wounds With Their Own Antibiotics (Part 4/4)",
-   "series": "first",
-   "status": "published",
-   "publish_at": "2026-12-04T19:00+01:00",
-   "published": "2026-12-04T19:00+01:00",
-   "views": 0,
-   "avg_pct": null,
-   "seconds": 16.85,
-   "url": "https://youtube.com/shorts/miXLcOyIgMo",
-   "note": "",
-   "poster": "p/2026-11-26-matabele-wound-care-and-antimicrobial-treatment-p4.jpg"
   }
  ],
  "overview": {
   "built": 301,
-  "published": 43,
+  "published": 45,
   "rejected": 26,
-  "waiting_you": 256,
+  "waiting_you": 254,
   "total_views": 1794,
   "median_views": 0,
   "by_series": {
@@ -816,16 +816,6 @@
  ],
  "topics_left": 29,
  "log": [
-  {
-   "t": "2026-12-13T20:18:07+01:00",
-   "stage": "publish",
-   "msg": "upload failed for 2026-11-26-glass-fibre-optics-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-13T20:18:08+01:00",
-   "stage": "publish",
-   "msg": "upload failed for 2026-11-26-kingfisher-shinkansen-long-p1: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
   {
    "t": "2026-12-13T20:18:08+01:00",
    "stage": "publish",
@@ -938,6 +928,16 @@
   },
   {
    "t": "2026-12-14T18:51:47+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-12-14T18:51:55+01:00",
+   "stage": "publish",
+   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+  },
+  {
+   "t": "2026-12-15T16:07:54+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }

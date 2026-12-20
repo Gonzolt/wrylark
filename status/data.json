@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:14:59+01:00",
+ "generated": "2026-12-20T22:34:58+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The 68 Milligram Robot That Jumps Off Water (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-17T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 31.32,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-26-water-jumping-water-surface-microrobot-p2.jpg"
-  },
   {
    "title": "The 68 Milligram Robot That Jumps Off Water (Part 3/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-17-bats-sonar-millions-of-years-before-the-navy-p1.jpg"
+  },
+  {
+   "title": "A Fossil Bat From 52 Million Years Ago Already Had Sonar Ears (Part 2/3)",
+   "series": "first",
+   "status": "waiting",
+   "publish_at": "2026-12-25T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 24.43,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-17-bats-sonar-millions-of-years-before-the-navy-p2.jpg"
   }
  ],
  "published": [

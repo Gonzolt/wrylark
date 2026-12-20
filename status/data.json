@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:34:39+01:00",
+ "generated": "2026-12-20T15:44:55+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -819,11 +819,6 @@
   {
    "t": "2026-12-19T20:24:25+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-11-26-glass-fibre-optics-p2: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-19T20:24:25+01:00",
-   "stage": "publish",
    "msg": "upload failed for 2026-11-26-glass-fibre-optics-p3: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   },
   {
@@ -940,6 +935,11 @@
    "t": "2026-12-19T20:24:35+01:00",
    "stage": null,
    "msg": "producer: run failed (YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again); retrying in 60 min"
+  },
+  {
+   "t": "2026-12-20T15:44:51+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

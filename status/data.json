@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:45:51+01:00",
+ "generated": "2026-12-21T17:55:55+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "Surgeons Copied a Wasp's Egg-Layer to Steer a Needle (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-18T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 26.01,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-26-wood-steerable-brain-surgery-needle-p2.jpg"
-  },
   {
    "title": "Surgeons Copied a Wasp's Egg-Layer to Steer a Needle (Part 3/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-20-slime-rail-network-design-algorithm-p1.jpg"
+  },
+  {
+   "title": "The Slime Mold That Redesigned Tokyo's Rail Map (Part 2/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-26T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 18.58,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-20-slime-rail-network-design-algorithm-p2.jpg"
   }
  ],
  "published": [

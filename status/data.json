@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:55:00+01:00",
+ "generated": "2026-12-21T17:35:28+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -819,11 +819,6 @@
   {
    "t": "2026-12-20T16:02:40+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p5: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
-  },
-  {
-   "t": "2026-12-20T16:02:40+01:00",
-   "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p6: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
@@ -940,6 +935,11 @@
    "t": "2026-12-20T22:04:47+01:00",
    "stage": "publish",
    "msg": "set ready: The Wall Paint Copied From a Lotus Leaf, After 22 Years of Work = full video + 6 parts (31.68 s, 30.91 s, 25.73 s, 27.5 s, 25.81 s, 22.68 s…"
+  },
+  {
+   "t": "2026-12-21T17:35:23+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

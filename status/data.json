@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-21T17:35:28+01:00",
+ "generated": "2026-12-21T17:45:51+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
   "state": "idle",
-  "note": "156 Shorts queued (30 days); next check soon",
+  "note": "154 Shorts queued (30 days); next check soon",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "Surgeons Copied a Wasp's Egg-Layer to Steer a Needle (Part 1/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-18T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 28.91,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-26-wood-steerable-brain-surgery-needle-p1.jpg"
-  },
   {
    "title": "Surgeons Copied a Wasp's Egg-Layer to Steer a Needle (Part 2/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-17-bats-sonar-millions-of-years-before-the-navy-p3.jpg"
+  },
+  {
+   "title": "The Slime Mold That Redesigned Tokyo's Rail Map (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-26T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 26.35,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-20-slime-rail-network-design-algorithm-p1.jpg"
   }
  ],
  "published": [
@@ -819,11 +819,6 @@
   {
    "t": "2026-12-20T16:02:40+01:00",
    "stage": "publish",
-   "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p6: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
-  },
-  {
-   "t": "2026-12-20T16:02:40+01:00",
-   "stage": "publish",
    "msg": "upload failed for 2026-12-04-mantis-polarization-camera-that-spots-cancer-long-p7: YouTube sign-in expired (in Testing mode Google revokes it after 7 …"
   },
   {
@@ -940,6 +935,11 @@
    "t": "2026-12-21T17:35:23+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-12-21T17:35:40+01:00",
+   "stage": "publish",
+   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   }
  ]
 }

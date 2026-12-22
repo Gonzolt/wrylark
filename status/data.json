@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:10:23+01:00",
+ "generated": "2026-12-22T10:30:26+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Mussel Glue That Replaced Toxic Plywood Adhesive (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-21T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 27.61,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-blue-formaldehyde-free-plywood-adhesive-p2.jpg"
-  },
   {
    "title": "The Mussel Glue That Replaced Toxic Plywood Adhesive (Part 3/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-21-termite-the-eastgate-centre-in-harare-cooled-wit-p1.jpg"
+  },
+  {
+   "title": "The Office Block Cooled by Copying a Termite Mound (Part 2/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-30T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 20.63,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-21-termite-the-eastgate-centre-in-harare-cooled-wit-p2.jpg"
   }
  ],
  "published": [

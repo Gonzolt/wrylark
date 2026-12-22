@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:10:16+01:00",
+ "generated": "2026-12-22T09:30:18+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Bat Trick Behind a Cane That Warns Blind Walkers (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-20T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 30.76,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-bat-the-ultracane-for-blind-walkers-p2.jpg"
-  },
   {
    "title": "The Bat Trick Behind a Cane That Warns Blind Walkers (Part 3/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-21-burdock-velcro-p1.jpg"
+  },
+  {
+   "title": "The Burrs on a Dog That Became Velcro (Part 2/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2026-12-29T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 23.17,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-21-burdock-velcro-p2.jpg"
   }
  ],
  "published": [

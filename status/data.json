@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T09:00:05+01:00",
+ "generated": "2026-12-23T09:10:16+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
   "state": "idle",
-  "note": "137 Shorts queued (30 days); next check soon",
+  "note": "136 Shorts queued (30 days); next check soon",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Sea Snail Venom That Became a Severe Pain Drug (Part 1/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-27T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 25.92,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-20-cone-ziconotide-prialt-painkiller-p1.jpg"
-  },
   {
    "title": "The Sea Snail Venom That Became a Severe Pain Drug (Part 2/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-cat-cia-acoustic-kitty-spy-cat-p3.jpg"
+  },
+  {
+   "title": "Solar Mirrors Were Laid Out Like Sunflower Seeds to Save Land (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-05T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 30.49,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-sunflower-spiral-heliostat-layout-for-solar-towe-p1.jpg"
   }
  ],
  "published": [
@@ -817,11 +817,6 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-20T21:42:49+01:00",
-   "stage": "publish",
-   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
    "t": "2026-12-20T21:42:54+01:00",
    "stage": "research",
    "msg": "long-form from The Shrimp Eye That Taught a Camera to Spot Cancer"
@@ -940,6 +935,11 @@
    "t": "2026-12-23T09:00:03+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-12-23T09:00:08+01:00",
+   "stage": "publish",
+   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
   }
  ]
 }

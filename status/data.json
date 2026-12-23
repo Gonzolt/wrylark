@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T09:30:20+01:00",
+ "generated": "2026-12-23T09:50:22+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
   "state": "idle",
-  "note": "135 Shorts queued (30 days); next check soon",
+  "note": "134 Shorts queued (30 days); next check soon",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Sea Snail Venom That Became a Severe Pain Drug (Part 3/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2026-12-28T11:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 19.71,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-20-cone-ziconotide-prialt-painkiller-p3.jpg"
-  },
   {
    "title": "The Burrs on a Dog That Became Velcro (Part 1/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-sunflower-spiral-heliostat-layout-for-solar-towe-p2.jpg"
+  },
+  {
+   "title": "Solar Mirrors Were Laid Out Like Sunflower Seeds to Save Land (Part 3/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-06T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 22.23,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-sunflower-spiral-heliostat-layout-for-solar-towe-p3.jpg"
   }
  ],
  "published": [

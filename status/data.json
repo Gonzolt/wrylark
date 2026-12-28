@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:25:08+01:00",
+ "generated": "2026-12-28T15:46:26+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
@@ -817,11 +817,6 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-20T21:45:59+01:00",
-   "stage": null,
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-rules1: OK (30 s)"
-  },
-  {
    "t": "2026-12-20T21:47:40+01:00",
    "stage": null,
    "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-review1: PASS 84 (101 s)"
@@ -940,6 +935,11 @@
    "t": "2026-12-27T14:14:41+01:00",
    "stage": "publish",
    "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+  },
+  {
+   "t": "2026-12-28T15:46:13+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

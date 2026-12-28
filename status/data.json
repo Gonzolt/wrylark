@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-28T15:46:26+01:00",
+ "generated": "2026-12-28T15:58:24+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "idle",
-  "note": "112 Shorts queued (30 days); next check soon",
+  "state": "making",
+  "note": "long-form from 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0557",
-  "title": "The Wall Paint Copied From a Lotus Leaf, After 22 Years of Work (Part 6/6)",
+  "id": "run-0559",
+  "title": "Long-form: The Porcupine Quill That Inspired a Better Surgical Staple",
   "series": "copied",
-  "state": "done",
-  "stage": "checks",
-  "started": "2026-12-20T22:02:50+01:00",
-  "ended": "2026-12-20T22:04:47+01:00",
+  "state": "failed",
+  "stage": "research",
+  "started": "2026-12-28T15:52:40+01:00",
+  "ended": "2026-12-28T15:53:14+01:00",
   "stages": {
    "research": {
-    "state": "wait"
+    "state": "fail"
    },
    "write": {
     "state": "wait"
@@ -26,13 +26,13 @@
     "state": "wait"
    },
    "voice": {
-    "state": "done"
+    "state": "wait"
    },
    "animate": {
-    "state": "done"
+    "state": "wait"
    },
    "checks": {
-    "state": "done"
+    "state": "wait"
    },
    "gate": {
     "state": "wait"
@@ -78,45 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "Solar Mirrors Were Laid Out Like Sunflower Seeds to Save Land (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-05T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 23.49,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-sunflower-spiral-heliostat-layout-for-solar-towe-p2.jpg"
-  },
-  {
-   "title": "Solar Mirrors Were Laid Out Like Sunflower Seeds to Save Land (Part 3/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-06T11:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 22.23,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-sunflower-spiral-heliostat-layout-for-solar-towe-p3.jpg"
-  },
-  {
-   "title": "Three Robots Built a Staircase With Nobody in Charge (Part 1/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-06T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 21.33,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-termite-termes-swarm-construction-robots-p1.jpg"
-  },
   {
    "title": "Three Robots Built a Staircase With Nobody in Charge (Part 2/3)",
    "series": "copied",
@@ -389,6 +350,45 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-boxfish-the-mercedes-bionic-car-s-stability-clai-p1.jpg"
+  },
+  {
+   "title": "Mercedes Copied a Fish That Was Built to Wobble (Part 2/3)",
+   "series": "said-no",
+   "status": "waiting",
+   "publish_at": "2027-01-13T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 22.59,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-boxfish-the-mercedes-bionic-car-s-stability-clai-p2.jpg"
+  },
+  {
+   "title": "Mercedes Copied a Fish That Was Built to Wobble (Part 3/3)",
+   "series": "said-no",
+   "status": "waiting",
+   "publish_at": "2027-01-14T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 23.17,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-boxfish-the-mercedes-bionic-car-s-stability-clai-p3.jpg"
+  },
+  {
+   "title": "Vampire Bat Spit Became a Stroke Drug Tested Up to 9 Hours (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-14T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 31.06,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-vampire-desmoteplase-clot-dissolving-stroke-drug-p1.jpg"
   }
  ],
  "published": [
@@ -817,56 +817,6 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-20T21:47:40+01:00",
-   "stage": null,
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-review1: PASS 84 (101 s)"
-  },
-  {
-   "t": "2026-12-20T21:47:40+01:00",
-   "stage": "review",
-   "msg": "fact-check PASS 84: Core story is supported: 22 years comes from Down To Earth (Nov 2000), which says Barthlott put in 22 years developing Lotusan, la…"
-  },
-  {
-   "t": "2026-12-20T21:53:31+01:00",
-   "stage": "animate",
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long: 147.07 s rendered in 307 s"
-  },
-  {
-   "t": "2026-12-20T21:53:47+01:00",
-   "stage": "checks",
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long: check failed: length (147.1 s)"
-  },
-  {
-   "t": "2026-12-20T21:55:05+01:00",
-   "stage": "animate",
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-p1: 31.68 s rendered in 60 s"
-  },
-  {
-   "t": "2026-12-20T21:56:28+01:00",
-   "stage": "animate",
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-p2: 30.91 s rendered in 55 s"
-  },
-  {
-   "t": "2026-12-20T21:58:30+01:00",
-   "stage": "animate",
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-p3: 25.73 s rendered in 77 s"
-  },
-  {
-   "t": "2026-12-20T22:00:36+01:00",
-   "stage": "animate",
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-p4: 27.5 s rendered in 82 s"
-  },
-  {
-   "t": "2026-12-20T22:02:39+01:00",
-   "stage": "animate",
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-p5: 25.81 s rendered in 81 s"
-  },
-  {
-   "t": "2026-12-20T22:04:36+01:00",
-   "stage": "animate",
-   "msg": "2026-12-20-lotus-lotusan-self-cleaning-facade-paint-long-p6: 22.68 s rendered in 68 s"
-  },
-  {
    "t": "2026-12-20T22:04:47+01:00",
    "stage": "publish",
    "msg": "set ready: The Wall Paint Copied From a Lotus Leaf, After 22 Years of Work = full video + 6 parts (31.68 s, 30.91 s, 25.73 s, 27.5 s, 25.81 s, 22.68 s…"
@@ -940,6 +890,56 @@
    "t": "2026-12-28T15:46:13+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-12-28T15:46:31+01:00",
+   "stage": "publish",
+   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+  },
+  {
+   "t": "2026-12-28T15:46:38+01:00",
+   "stage": "research",
+   "msg": "weekly long-form picked: 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap"
+  },
+  {
+   "t": "2026-12-28T15:46:43+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-28T15:46:50+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (6 s)"
+  },
+  {
+   "t": "2026-12-28T15:46:50+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
+  },
+  {
+   "t": "2026-12-28T15:51:59+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-12-28T15:52:13+01:00",
+   "stage": "publish",
+   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+  },
+  {
+   "t": "2026-12-28T15:52:40+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-28T15:53:14+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (34 s)"
+  },
+  {
+   "t": "2026-12-28T15:53:14+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
   }
  ]
 }

@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-28T15:58:24+01:00",
+ "generated": "2026-12-29T09:00:05+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "making",
-  "note": "long-form from 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap",
+  "state": "backing off",
+  "note": "writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0559",
+  "id": "run-0561",
   "title": "Long-form: The Porcupine Quill That Inspired a Better Surgical Staple",
   "series": "copied",
   "state": "failed",
   "stage": "research",
-  "started": "2026-12-28T15:52:40+01:00",
-  "ended": "2026-12-28T15:53:14+01:00",
+  "started": "2026-12-28T16:03:46+01:00",
+  "ended": "2026-12-28T16:03:55+01:00",
   "stages": {
    "research": {
     "state": "fail"
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "Three Robots Built a Staircase With Nobody in Charge (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-06T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 23.64,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-termite-termes-swarm-construction-robots-p2.jpg"
-  },
   {
    "title": "Three Robots Built a Staircase With Nobody in Charge (Part 3/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-vampire-desmoteplase-clot-dissolving-stroke-drug-p1.jpg"
+  },
+  {
+   "title": "Vampire Bat Spit Became a Stroke Drug Tested Up to 9 Hours (Part 2/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-14T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 21.01,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-vampire-desmoteplase-clot-dissolving-stroke-drug-p2.jpg"
   }
  ],
  "published": [
@@ -817,41 +817,6 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-20T22:04:47+01:00",
-   "stage": "publish",
-   "msg": "set ready: The Wall Paint Copied From a Lotus Leaf, After 22 Years of Work = full video + 6 parts (31.68 s, 30.91 s, 25.73 s, 27.5 s, 25.81 s, 22.68 s…"
-  },
-  {
-   "t": "2026-12-21T17:35:23+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
-   "t": "2026-12-21T17:35:40+01:00",
-   "stage": "publish",
-   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-22T09:00:04+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
-   "t": "2026-12-22T09:00:09+01:00",
-   "stage": "publish",
-   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-22T15:00:55+01:00",
-   "stage": "publish",
-   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-23T09:00:03+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
    "t": "2026-12-23T09:00:08+01:00",
    "stage": "publish",
    "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
@@ -940,6 +905,41 @@
    "t": "2026-12-28T15:53:14+01:00",
    "stage": null,
    "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
+  },
+  {
+   "t": "2026-12-28T15:58:30+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-28T15:58:37+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (7 s)"
+  },
+  {
+   "t": "2026-12-28T15:58:37+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
+  },
+  {
+   "t": "2026-12-28T16:03:46+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-28T16:03:55+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (9 s)"
+  },
+  {
+   "t": "2026-12-28T16:03:55+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
+  },
+  {
+   "t": "2026-12-29T09:00:03+01:00",
+   "stage": null,
+   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
   }
  ]
 }

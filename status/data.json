@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-29T11:16:36+01:00",
+ "generated": "2026-12-29T11:27:24+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "making",
-  "note": "long-form from 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap",
+  "state": "backing off",
+  "note": "writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0566",
+  "id": "run-0567",
   "title": "Long-form: The Porcupine Quill That Inspired a Better Surgical Staple",
   "series": "copied",
   "state": "failed",
   "stage": "research",
-  "started": "2026-12-29T10:15:48+01:00",
-  "ended": "2026-12-29T10:15:51+01:00",
+  "started": "2026-12-29T11:16:44+01:00",
+  "ended": "2026-12-29T11:16:58+01:00",
   "stages": {
    "research": {
     "state": "fail"
@@ -817,21 +817,6 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-28T15:53:14+01:00",
-   "stage": null,
-   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (34 s)"
-  },
-  {
-   "t": "2026-12-28T15:53:14+01:00",
-   "stage": null,
-   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
-  },
-  {
-   "t": "2026-12-28T15:58:30+01:00",
-   "stage": "research",
-   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
-  },
-  {
    "t": "2026-12-28T15:58:37+01:00",
    "stage": null,
    "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (7 s)"
@@ -938,6 +923,21 @@
   },
   {
    "t": "2026-12-29T10:15:51+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
+  },
+  {
+   "t": "2026-12-29T11:16:44+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-29T11:16:58+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (14 s)"
+  },
+  {
+   "t": "2026-12-29T11:16:58+01:00",
    "stage": null,
    "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
   }

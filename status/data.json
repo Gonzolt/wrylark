@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-29T09:00:05+01:00",
+ "generated": "2026-12-29T09:10:30+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "backing off",
-  "note": "writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)",
+  "state": "making",
+  "note": "long-form from 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0561",
+  "id": "run-0563",
   "title": "Long-form: The Porcupine Quill That Inspired a Better Surgical Staple",
   "series": "copied",
   "state": "failed",
   "stage": "research",
-  "started": "2026-12-28T16:03:46+01:00",
-  "ended": "2026-12-28T16:03:55+01:00",
+  "started": "2026-12-29T09:05:22+01:00",
+  "ended": "2026-12-29T09:05:26+01:00",
   "stages": {
    "research": {
     "state": "fail"
@@ -78,45 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "Three Robots Built a Staircase With Nobody in Charge (Part 3/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-07T11:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 23.1,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-termite-termes-swarm-construction-robots-p3.jpg"
-  },
-  {
-   "title": "Engineers Copied Cuttlefish Skin Pixel by Pixel (Part 1/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-07T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 25.54,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-cuttlefish-camouflaging-optoelectronic-skin-p1.jpg"
-  },
-  {
-   "title": "Engineers Copied Cuttlefish Skin Pixel by Pixel (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-07T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 20.31,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-cuttlefish-camouflaging-optoelectronic-skin-p2.jpg"
-  },
   {
    "title": "Engineers Copied Cuttlefish Skin Pixel by Pixel (Part 3/3)",
    "series": "copied",
@@ -389,6 +350,45 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-vampire-desmoteplase-clot-dissolving-stroke-drug-p2.jpg"
+  },
+  {
+   "title": "Vampire Bat Spit Became a Stroke Drug Tested Up to 9 Hours (Part 3/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-15T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 17.0,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-vampire-desmoteplase-clot-dissolving-stroke-drug-p3.jpg"
+  },
+  {
+   "title": "Researchers Fired Electronics at a Wall Like a Woodpecker (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-15T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 23.77,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-woodpecker-shock-proof-flight-recorder-casings-p1.jpg"
+  },
+  {
+   "title": "Researchers Fired Electronics at a Wall Like a Woodpecker (Part 2/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-15T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 18.84,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-woodpecker-shock-proof-flight-recorder-casings-p2.jpg"
   }
  ],
  "published": [
@@ -817,41 +817,6 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-23T09:00:08+01:00",
-   "stage": "publish",
-   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-23T15:01:03+01:00",
-   "stage": "publish",
-   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-24T14:11:17+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
-   "t": "2026-12-24T14:11:37+01:00",
-   "stage": "publish",
-   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
-   "t": "2026-12-24T14:16:59+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
-   "t": "2026-12-27T14:14:30+01:00",
-   "stage": null,
-   "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
-  },
-  {
-   "t": "2026-12-27T14:14:41+01:00",
-   "stage": "publish",
-   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
-  },
-  {
    "t": "2026-12-28T15:46:13+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
@@ -940,6 +905,41 @@
    "t": "2026-12-29T09:00:03+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-12-29T09:00:08+01:00",
+   "stage": "publish",
+   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+  },
+  {
+   "t": "2026-12-29T09:00:14+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-29T09:00:19+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (4 s)"
+  },
+  {
+   "t": "2026-12-29T09:00:19+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
+  },
+  {
+   "t": "2026-12-29T09:05:22+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-29T09:05:26+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (4 s)"
+  },
+  {
+   "t": "2026-12-29T09:05:26+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
   }
  ]
 }

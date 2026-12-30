@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-30T09:00:04+01:00",
+ "generated": "2026-12-30T09:10:30+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "backing off",
-  "note": "writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)",
+  "state": "making",
+  "note": "long-form from 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0572",
+  "id": "run-0574",
   "title": "Long-form: The Porcupine Quill That Inspired a Better Surgical Staple",
   "series": "copied",
   "state": "failed",
   "stage": "research",
-  "started": "2026-12-29T16:18:06+01:00",
-  "ended": "2026-12-29T16:18:11+01:00",
+  "started": "2026-12-30T09:05:22+01:00",
+  "ended": "2026-12-30T09:05:26+01:00",
   "stages": {
    "research": {
     "state": "fail"
@@ -78,45 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Butterfly Trick That Colours Fabric With No Dye (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-10T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 22.91,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-morpho-morphotex-dye-free-colour-fibre-p2.jpg"
-  },
-  {
-   "title": "The Butterfly Trick That Colours Fabric With No Dye (Part 3/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-11T11:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 22.1,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-morpho-morphotex-dye-free-colour-fibre-p3.jpg"
-  },
-  {
-   "title": "The Fish Slime Thread 100 Times Thinner Than a Hair (Part 1/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-11T15:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 23.13,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-hagfish-slime-thread-protein-fibres-p1.jpg"
-  },
   {
    "title": "The Fish Slime Thread 100 Times Thinner Than a Hair (Part 2/3)",
    "series": "copied",
@@ -389,6 +350,45 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-soviet-dog-delivered-anti-tank-mine-p1.jpg"
+  },
+  {
+   "title": "The Soviet Dogs Trained to Blow Up Tanks Ran to Their Own (Part 2/3)",
+   "series": "said-no",
+   "status": "waiting",
+   "publish_at": "2027-01-18T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 21.89,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-soviet-dog-delivered-anti-tank-mine-p2.jpg"
+  },
+  {
+   "title": "The Soviet Dogs Trained to Blow Up Tanks Ran to Their Own (Part 3/3)",
+   "series": "said-no",
+   "status": "waiting",
+   "publish_at": "2027-01-19T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 18.3,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-soviet-dog-delivered-anti-tank-mine-p3.jpg"
+  },
+  {
+   "title": "Researchers Borrowed Slug Slime to Seal a Pig Heart (Part 1/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-19T15:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 21.12,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-slug-slug-slime-surgical-glue-that-seals-a-beati-p1.jpg"
   }
  ],
  "published": [
@@ -817,41 +817,6 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-29T09:15:42+01:00",
-   "stage": null,
-   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (3 s)"
-  },
-  {
-   "t": "2026-12-29T09:15:42+01:00",
-   "stage": null,
-   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
-  },
-  {
-   "t": "2026-12-29T10:15:48+01:00",
-   "stage": "research",
-   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
-  },
-  {
-   "t": "2026-12-29T10:15:51+01:00",
-   "stage": null,
-   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (3 s)"
-  },
-  {
-   "t": "2026-12-29T10:15:51+01:00",
-   "stage": null,
-   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
-  },
-  {
-   "t": "2026-12-29T11:16:44+01:00",
-   "stage": "research",
-   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
-  },
-  {
-   "t": "2026-12-29T11:16:58+01:00",
-   "stage": null,
-   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (14 s)"
-  },
-  {
    "t": "2026-12-29T11:16:58+01:00",
    "stage": null,
    "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
@@ -940,6 +905,41 @@
    "t": "2026-12-30T09:00:03+01:00",
    "stage": null,
    "msg": "producer started: makes Shorts until the schedule is full, sleeps through usage limits"
+  },
+  {
+   "t": "2026-12-30T09:00:07+01:00",
+   "stage": "publish",
+   "msg": "stats failed: YouTube sign-in expired (in Testing mode Google revokes it after 7 days); connect again"
+  },
+  {
+   "t": "2026-12-30T09:00:14+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-30T09:00:17+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (4 s)"
+  },
+  {
+   "t": "2026-12-30T09:00:17+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
+  },
+  {
+   "t": "2026-12-30T09:05:22+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-30T09:05:26+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (4 s)"
+  },
+  {
+   "t": "2026-12-30T09:05:26+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
   }
  ]
 }

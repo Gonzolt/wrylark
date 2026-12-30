@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-30T09:10:30+01:00",
+ "generated": "2026-12-30T09:25:48+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "making",
-  "note": "long-form from 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap",
+  "state": "backing off",
+  "note": "writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
-  "id": "run-0574",
+  "id": "run-0576",
   "title": "Long-form: The Porcupine Quill That Inspired a Better Surgical Staple",
   "series": "copied",
   "state": "failed",
   "stage": "research",
-  "started": "2026-12-30T09:05:22+01:00",
-  "ended": "2026-12-30T09:05:26+01:00",
+  "started": "2026-12-30T09:15:41+01:00",
+  "ended": "2026-12-30T09:15:45+01:00",
   "stages": {
    "research": {
     "state": "fail"
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Fish Slime Thread 100 Times Thinner Than a Hair (Part 2/3)",
-   "series": "copied",
-   "status": "waiting",
-   "publish_at": "2027-01-11T19:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 22.17,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-hagfish-slime-thread-protein-fibres-p2.jpg"
-  },
   {
    "title": "The Fish Slime Thread 100 Times Thinner Than a Hair (Part 3/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-27-slug-slug-slime-surgical-glue-that-seals-a-beati-p1.jpg"
+  },
+  {
+   "title": "Researchers Borrowed Slug Slime to Seal a Pig Heart (Part 2/3)",
+   "series": "copied",
+   "status": "waiting",
+   "publish_at": "2027-01-19T19:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 22.74,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-27-slug-slug-slime-surgical-glue-that-seals-a-beati-p2.jpg"
   }
  ],
  "published": [
@@ -817,36 +817,6 @@
  "topics_left": 29,
  "log": [
   {
-   "t": "2026-12-29T11:16:58+01:00",
-   "stage": null,
-   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
-  },
-  {
-   "t": "2026-12-29T12:17:07+01:00",
-   "stage": "research",
-   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
-  },
-  {
-   "t": "2026-12-29T12:17:12+01:00",
-   "stage": null,
-   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (5 s)"
-  },
-  {
-   "t": "2026-12-29T12:17:12+01:00",
-   "stage": null,
-   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
-  },
-  {
-   "t": "2026-12-29T13:17:22+01:00",
-   "stage": "research",
-   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
-  },
-  {
-   "t": "2026-12-29T13:17:27+01:00",
-   "stage": null,
-   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (5 s)"
-  },
-  {
    "t": "2026-12-29T13:17:27+01:00",
    "stage": null,
    "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
@@ -940,6 +910,36 @@
    "t": "2026-12-30T09:05:26+01:00",
    "stage": null,
    "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
+  },
+  {
+   "t": "2026-12-30T09:10:33+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-30T09:10:36+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (3 s)"
+  },
+  {
+   "t": "2026-12-30T09:10:36+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 5 min"
+  },
+  {
+   "t": "2026-12-30T09:15:41+01:00",
+   "stage": "research",
+   "msg": "long-form from The Porcupine Quill That Inspired a Better Surgical Staple"
+  },
+  {
+   "t": "2026-12-30T09:15:45+01:00",
+   "stage": null,
+   "msg": "2026-12-28-porcupine-low-force-hard-to-remove-surgical-long-write: Failed to authenticate: OAuth session expired and could not be refreshed (4 s)"
+  },
+  {
+   "t": "2026-12-30T09:15:45+01:00",
+   "stage": null,
+   "msg": "producer: run failed (writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)); retrying in 60 min"
   }
  ]
 }

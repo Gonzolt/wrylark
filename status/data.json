@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-02T17:27:34+01:00",
+ "generated": "2027-01-02T18:17:35+01:00",
  "channel": "Wrylark",
  "handle": "wrylark",
  "producer": {
-  "state": "backing off",
-  "note": "writer wrote no long.json (Failed to authenticate: OAuth session expired and could not be refreshed)",
+  "state": "making",
+  "note": "long-form from 2026-11-20-porcupine-low-force-hard-to-remove-surgical-stap",
   "until": "2026-11-26T18:43+01:00"
  },
  "run": {
@@ -78,19 +78,6 @@
  ],
  "upload_blocked_until": null,
  "upcoming": [
-  {
-   "title": "The Soviet Dogs Trained to Blow Up Tanks Ran to Their Own (Part 3/3)",
-   "series": "said-no",
-   "status": "waiting",
-   "publish_at": "2027-01-19T11:00+01:00",
-   "published": null,
-   "views": null,
-   "avg_pct": null,
-   "seconds": 18.3,
-   "url": null,
-   "note": "uploads at the next chance",
-   "poster": "p/2026-11-27-soviet-dog-delivered-anti-tank-mine-p3.jpg"
-  },
   {
    "title": "Researchers Borrowed Slug Slime to Seal a Pig Heart (Part 1/3)",
    "series": "copied",
@@ -389,6 +376,19 @@
    "url": null,
    "note": "uploads at the next chance",
    "poster": "p/2026-11-26-archerfish-water-pistol-p2.jpg"
+  },
+  {
+   "title": "The Fish That Shoots Insects Off Branches With Water (Part 3/3)",
+   "series": "first",
+   "status": "waiting",
+   "publish_at": "2027-01-27T11:00+01:00",
+   "published": null,
+   "views": null,
+   "avg_pct": null,
+   "seconds": 26.5,
+   "url": null,
+   "note": "uploads at the next chance",
+   "poster": "p/2026-11-26-archerfish-water-pistol-p3.jpg"
   }
  ],
  "published": [
